@@ -982,7 +982,7 @@ External Setpoint Generation:
 			</Relations>
 		</DataType>
 	</DataTypes>
-	<Instance TmcHash="{68C3770B-0048-9120-4C0E-603DDB9C6B5A}">
+	<Instance TmcHash="{A7C269EE-8E19-42A2-A220-5F939EFB79AE}">
 		<Vars VarGrpType="1">
 			<Name>PlcTask Inputs</Name>
 			<Var>
@@ -1287,10 +1287,6 @@ External Setpoint Generation:
 				<Type GUID="{25521FAA-EA5F-4C7F-8864-BBCCDACD2E98}" Namespace="MC">NCTOPLC_AXIS_REF</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[1].fbMotionAxis.fbParMgrNc.fbNcParManager.nAxisId</Name>
-				<Type>UDINT</Type>
-			</Var>
-			<Var>
 				<Name>Main.fbMotionArr[1].fbEncoderScaling.nRawEncoderULINT</Name>
 				<Type>ULINT</Type>
 			</Var>
@@ -1315,18 +1311,18 @@ External Setpoint Generation:
 				<Type>UDINT</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[1].fbLimSwStatus.bLimitForwardEnable</Name>
+				<Name>Main.fbMotionArr[1].fbLimSwStatus.bLimitFwd</Name>
 				<Comment><![CDATA[ Hardware 
  NC Forward Limit Switch: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[1].fbLimSwStatus.bLimitBackwardEnable</Name>
+				<Name>Main.fbMotionArr[1].fbLimSwStatus.bLimitBwd</Name>
 				<Comment><![CDATA[ NC Backward Limit Switch: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[1].fbLimSwStatus.bLimitHome</Name>
+				<Name>Main.fbMotionArr[1].fbLimSwStatus.bHomeSensor</Name>
 				<Comment><![CDATA[ NO Home Switch: TRUE if at home]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
@@ -1334,10 +1330,6 @@ External Setpoint Generation:
 				<Name>Main.fbMotionArr[1].fbMotionInterlocksCommon.bHardwareEnable</Name>
 				<Comment><![CDATA[ NC STO Input: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
-			</Var>
-			<Var>
-				<Name>Main.fbMotionArr[2].fbMotionAxis.fbParMgrNc.fbNcParManager.nAxisId</Name>
-				<Type>UDINT</Type>
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[2].fbEncoderScaling.nRawEncoderULINT</Name>
@@ -1364,18 +1356,18 @@ External Setpoint Generation:
 				<Type>UDINT</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[2].fbLimSwStatus.bLimitForwardEnable</Name>
+				<Name>Main.fbMotionArr[2].fbLimSwStatus.bLimitFwd</Name>
 				<Comment><![CDATA[ Hardware 
  NC Forward Limit Switch: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[2].fbLimSwStatus.bLimitBackwardEnable</Name>
+				<Name>Main.fbMotionArr[2].fbLimSwStatus.bLimitBwd</Name>
 				<Comment><![CDATA[ NC Backward Limit Switch: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[2].fbLimSwStatus.bLimitHome</Name>
+				<Name>Main.fbMotionArr[2].fbLimSwStatus.bHomeSensor</Name>
 				<Comment><![CDATA[ NO Home Switch: TRUE if at home]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
@@ -1383,10 +1375,6 @@ External Setpoint Generation:
 				<Name>Main.fbMotionArr[2].fbMotionInterlocksCommon.bHardwareEnable</Name>
 				<Comment><![CDATA[ NC STO Input: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
-			</Var>
-			<Var>
-				<Name>Main.fbMotionArr[3].fbMotionAxis.fbParMgrNc.fbNcParManager.nAxisId</Name>
-				<Type>UDINT</Type>
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[3].fbEncoderScaling.nRawEncoderULINT</Name>
@@ -1413,18 +1401,18 @@ External Setpoint Generation:
 				<Type>UDINT</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[3].fbLimSwStatus.bLimitForwardEnable</Name>
+				<Name>Main.fbMotionArr[3].fbLimSwStatus.bLimitFwd</Name>
 				<Comment><![CDATA[ Hardware 
  NC Forward Limit Switch: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[3].fbLimSwStatus.bLimitBackwardEnable</Name>
+				<Name>Main.fbMotionArr[3].fbLimSwStatus.bLimitBwd</Name>
 				<Comment><![CDATA[ NC Backward Limit Switch: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[3].fbLimSwStatus.bLimitHome</Name>
+				<Name>Main.fbMotionArr[3].fbLimSwStatus.bHomeSensor</Name>
 				<Comment><![CDATA[ NO Home Switch: TRUE if at home]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
@@ -1432,10 +1420,6 @@ External Setpoint Generation:
 				<Name>Main.fbMotionArr[3].fbMotionInterlocksCommon.bHardwareEnable</Name>
 				<Comment><![CDATA[ NC STO Input: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
-			</Var>
-			<Var>
-				<Name>Main.fbMotionArr[4].fbMotionAxis.fbParMgrNc.fbNcParManager.nAxisId</Name>
-				<Type>UDINT</Type>
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[4].fbEncoderScaling.nRawEncoderULINT</Name>
@@ -1462,18 +1446,18 @@ External Setpoint Generation:
 				<Type>UDINT</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[4].fbLimSwStatus.bLimitForwardEnable</Name>
+				<Name>Main.fbMotionArr[4].fbLimSwStatus.bLimitFwd</Name>
 				<Comment><![CDATA[ Hardware 
  NC Forward Limit Switch: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[4].fbLimSwStatus.bLimitBackwardEnable</Name>
+				<Name>Main.fbMotionArr[4].fbLimSwStatus.bLimitBwd</Name>
 				<Comment><![CDATA[ NC Backward Limit Switch: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[4].fbLimSwStatus.bLimitHome</Name>
+				<Name>Main.fbMotionArr[4].fbLimSwStatus.bHomeSensor</Name>
 				<Comment><![CDATA[ NO Home Switch: TRUE if at home]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
@@ -1481,10 +1465,6 @@ External Setpoint Generation:
 				<Name>Main.fbMotionArr[4].fbMotionInterlocksCommon.bHardwareEnable</Name>
 				<Comment><![CDATA[ NC STO Input: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
-			</Var>
-			<Var>
-				<Name>Main.fbMotionArr[5].fbMotionAxis.fbParMgrNc.fbNcParManager.nAxisId</Name>
-				<Type>UDINT</Type>
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[5].fbEncoderScaling.nRawEncoderULINT</Name>
@@ -1511,18 +1491,18 @@ External Setpoint Generation:
 				<Type>UDINT</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[5].fbLimSwStatus.bLimitForwardEnable</Name>
+				<Name>Main.fbMotionArr[5].fbLimSwStatus.bLimitFwd</Name>
 				<Comment><![CDATA[ Hardware 
  NC Forward Limit Switch: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[5].fbLimSwStatus.bLimitBackwardEnable</Name>
+				<Name>Main.fbMotionArr[5].fbLimSwStatus.bLimitBwd</Name>
 				<Comment><![CDATA[ NC Backward Limit Switch: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[5].fbLimSwStatus.bLimitHome</Name>
+				<Name>Main.fbMotionArr[5].fbLimSwStatus.bHomeSensor</Name>
 				<Comment><![CDATA[ NO Home Switch: TRUE if at home]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
@@ -1530,10 +1510,6 @@ External Setpoint Generation:
 				<Name>Main.fbMotionArr[5].fbMotionInterlocksCommon.bHardwareEnable</Name>
 				<Comment><![CDATA[ NC STO Input: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
-			</Var>
-			<Var>
-				<Name>Main.fbMotionArr[6].fbMotionAxis.fbParMgrNc.fbNcParManager.nAxisId</Name>
-				<Type>UDINT</Type>
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[6].fbEncoderScaling.nRawEncoderULINT</Name>
@@ -1560,18 +1536,18 @@ External Setpoint Generation:
 				<Type>UDINT</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[6].fbLimSwStatus.bLimitForwardEnable</Name>
+				<Name>Main.fbMotionArr[6].fbLimSwStatus.bLimitFwd</Name>
 				<Comment><![CDATA[ Hardware 
  NC Forward Limit Switch: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[6].fbLimSwStatus.bLimitBackwardEnable</Name>
+				<Name>Main.fbMotionArr[6].fbLimSwStatus.bLimitBwd</Name>
 				<Comment><![CDATA[ NC Backward Limit Switch: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[6].fbLimSwStatus.bLimitHome</Name>
+				<Name>Main.fbMotionArr[6].fbLimSwStatus.bHomeSensor</Name>
 				<Comment><![CDATA[ NO Home Switch: TRUE if at home]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
@@ -1579,10 +1555,6 @@ External Setpoint Generation:
 				<Name>Main.fbMotionArr[6].fbMotionInterlocksCommon.bHardwareEnable</Name>
 				<Comment><![CDATA[ NC STO Input: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
-			</Var>
-			<Var>
-				<Name>Main.fbMotionArr[7].fbMotionAxis.fbParMgrNc.fbNcParManager.nAxisId</Name>
-				<Type>UDINT</Type>
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[7].fbEncoderScaling.nRawEncoderULINT</Name>
@@ -1609,18 +1581,18 @@ External Setpoint Generation:
 				<Type>UDINT</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[7].fbLimSwStatus.bLimitForwardEnable</Name>
+				<Name>Main.fbMotionArr[7].fbLimSwStatus.bLimitFwd</Name>
 				<Comment><![CDATA[ Hardware 
  NC Forward Limit Switch: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[7].fbLimSwStatus.bLimitBackwardEnable</Name>
+				<Name>Main.fbMotionArr[7].fbLimSwStatus.bLimitBwd</Name>
 				<Comment><![CDATA[ NC Backward Limit Switch: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[7].fbLimSwStatus.bLimitHome</Name>
+				<Name>Main.fbMotionArr[7].fbLimSwStatus.bHomeSensor</Name>
 				<Comment><![CDATA[ NO Home Switch: TRUE if at home]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
@@ -1628,10 +1600,6 @@ External Setpoint Generation:
 				<Name>Main.fbMotionArr[7].fbMotionInterlocksCommon.bHardwareEnable</Name>
 				<Comment><![CDATA[ NC STO Input: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
-			</Var>
-			<Var>
-				<Name>Main.fbMotionArr[8].fbMotionAxis.fbParMgrNc.fbNcParManager.nAxisId</Name>
-				<Type>UDINT</Type>
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[8].fbEncoderScaling.nRawEncoderULINT</Name>
@@ -1658,18 +1626,18 @@ External Setpoint Generation:
 				<Type>UDINT</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[8].fbLimSwStatus.bLimitForwardEnable</Name>
+				<Name>Main.fbMotionArr[8].fbLimSwStatus.bLimitFwd</Name>
 				<Comment><![CDATA[ Hardware 
  NC Forward Limit Switch: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[8].fbLimSwStatus.bLimitBackwardEnable</Name>
+				<Name>Main.fbMotionArr[8].fbLimSwStatus.bLimitBwd</Name>
 				<Comment><![CDATA[ NC Backward Limit Switch: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[8].fbLimSwStatus.bLimitHome</Name>
+				<Name>Main.fbMotionArr[8].fbLimSwStatus.bHomeSensor</Name>
 				<Comment><![CDATA[ NO Home Switch: TRUE if at home]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
@@ -1677,10 +1645,6 @@ External Setpoint Generation:
 				<Name>Main.fbMotionArr[8].fbMotionInterlocksCommon.bHardwareEnable</Name>
 				<Comment><![CDATA[ NC STO Input: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
-			</Var>
-			<Var>
-				<Name>Main.fbMotionArr[9].fbMotionAxis.fbParMgrNc.fbNcParManager.nAxisId</Name>
-				<Type>UDINT</Type>
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[9].fbEncoderScaling.nRawEncoderULINT</Name>
@@ -1707,18 +1671,18 @@ External Setpoint Generation:
 				<Type>UDINT</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[9].fbLimSwStatus.bLimitForwardEnable</Name>
+				<Name>Main.fbMotionArr[9].fbLimSwStatus.bLimitFwd</Name>
 				<Comment><![CDATA[ Hardware 
  NC Forward Limit Switch: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[9].fbLimSwStatus.bLimitBackwardEnable</Name>
+				<Name>Main.fbMotionArr[9].fbLimSwStatus.bLimitBwd</Name>
 				<Comment><![CDATA[ NC Backward Limit Switch: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[9].fbLimSwStatus.bLimitHome</Name>
+				<Name>Main.fbMotionArr[9].fbLimSwStatus.bHomeSensor</Name>
 				<Comment><![CDATA[ NO Home Switch: TRUE if at home]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
@@ -1726,10 +1690,6 @@ External Setpoint Generation:
 				<Name>Main.fbMotionArr[9].fbMotionInterlocksCommon.bHardwareEnable</Name>
 				<Comment><![CDATA[ NC STO Input: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
-			</Var>
-			<Var>
-				<Name>Main.fbMotionArr[10].fbMotionAxis.fbParMgrNc.fbNcParManager.nAxisId</Name>
-				<Type>UDINT</Type>
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[10].fbEncoderScaling.nRawEncoderULINT</Name>
@@ -1756,18 +1716,18 @@ External Setpoint Generation:
 				<Type>UDINT</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[10].fbLimSwStatus.bLimitForwardEnable</Name>
+				<Name>Main.fbMotionArr[10].fbLimSwStatus.bLimitFwd</Name>
 				<Comment><![CDATA[ Hardware 
  NC Forward Limit Switch: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[10].fbLimSwStatus.bLimitBackwardEnable</Name>
+				<Name>Main.fbMotionArr[10].fbLimSwStatus.bLimitBwd</Name>
 				<Comment><![CDATA[ NC Backward Limit Switch: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[10].fbLimSwStatus.bLimitHome</Name>
+				<Name>Main.fbMotionArr[10].fbLimSwStatus.bHomeSensor</Name>
 				<Comment><![CDATA[ NO Home Switch: TRUE if at home]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
@@ -1775,10 +1735,6 @@ External Setpoint Generation:
 				<Name>Main.fbMotionArr[10].fbMotionInterlocksCommon.bHardwareEnable</Name>
 				<Comment><![CDATA[ NC STO Input: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
-			</Var>
-			<Var>
-				<Name>Main.fbMotionArr[11].fbMotionAxis.fbParMgrNc.fbNcParManager.nAxisId</Name>
-				<Type>UDINT</Type>
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[11].fbEncoderScaling.nRawEncoderULINT</Name>
@@ -1805,18 +1761,18 @@ External Setpoint Generation:
 				<Type>UDINT</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[11].fbLimSwStatus.bLimitForwardEnable</Name>
+				<Name>Main.fbMotionArr[11].fbLimSwStatus.bLimitFwd</Name>
 				<Comment><![CDATA[ Hardware 
  NC Forward Limit Switch: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[11].fbLimSwStatus.bLimitBackwardEnable</Name>
+				<Name>Main.fbMotionArr[11].fbLimSwStatus.bLimitBwd</Name>
 				<Comment><![CDATA[ NC Backward Limit Switch: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[11].fbLimSwStatus.bLimitHome</Name>
+				<Name>Main.fbMotionArr[11].fbLimSwStatus.bHomeSensor</Name>
 				<Comment><![CDATA[ NO Home Switch: TRUE if at home]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
@@ -1824,10 +1780,6 @@ External Setpoint Generation:
 				<Name>Main.fbMotionArr[11].fbMotionInterlocksCommon.bHardwareEnable</Name>
 				<Comment><![CDATA[ NC STO Input: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
-			</Var>
-			<Var>
-				<Name>Main.fbMotionArr[12].fbMotionAxis.fbParMgrNc.fbNcParManager.nAxisId</Name>
-				<Type>UDINT</Type>
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[12].fbEncoderScaling.nRawEncoderULINT</Name>
@@ -1854,18 +1806,18 @@ External Setpoint Generation:
 				<Type>UDINT</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[12].fbLimSwStatus.bLimitForwardEnable</Name>
+				<Name>Main.fbMotionArr[12].fbLimSwStatus.bLimitFwd</Name>
 				<Comment><![CDATA[ Hardware 
  NC Forward Limit Switch: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[12].fbLimSwStatus.bLimitBackwardEnable</Name>
+				<Name>Main.fbMotionArr[12].fbLimSwStatus.bLimitBwd</Name>
 				<Comment><![CDATA[ NC Backward Limit Switch: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[12].fbLimSwStatus.bLimitHome</Name>
+				<Name>Main.fbMotionArr[12].fbLimSwStatus.bHomeSensor</Name>
 				<Comment><![CDATA[ NO Home Switch: TRUE if at home]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
@@ -1873,10 +1825,6 @@ External Setpoint Generation:
 				<Name>Main.fbMotionArr[12].fbMotionInterlocksCommon.bHardwareEnable</Name>
 				<Comment><![CDATA[ NC STO Input: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
-			</Var>
-			<Var>
-				<Name>Main.fbMotionArr[13].fbMotionAxis.fbParMgrNc.fbNcParManager.nAxisId</Name>
-				<Type>UDINT</Type>
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[13].fbEncoderScaling.nRawEncoderULINT</Name>
@@ -1903,18 +1851,18 @@ External Setpoint Generation:
 				<Type>UDINT</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[13].fbLimSwStatus.bLimitForwardEnable</Name>
+				<Name>Main.fbMotionArr[13].fbLimSwStatus.bLimitFwd</Name>
 				<Comment><![CDATA[ Hardware 
  NC Forward Limit Switch: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[13].fbLimSwStatus.bLimitBackwardEnable</Name>
+				<Name>Main.fbMotionArr[13].fbLimSwStatus.bLimitBwd</Name>
 				<Comment><![CDATA[ NC Backward Limit Switch: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[13].fbLimSwStatus.bLimitHome</Name>
+				<Name>Main.fbMotionArr[13].fbLimSwStatus.bHomeSensor</Name>
 				<Comment><![CDATA[ NO Home Switch: TRUE if at home]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
@@ -1922,10 +1870,6 @@ External Setpoint Generation:
 				<Name>Main.fbMotionArr[13].fbMotionInterlocksCommon.bHardwareEnable</Name>
 				<Comment><![CDATA[ NC STO Input: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
-			</Var>
-			<Var>
-				<Name>Main.fbMotionArr[14].fbMotionAxis.fbParMgrNc.fbNcParManager.nAxisId</Name>
-				<Type>UDINT</Type>
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[14].fbEncoderScaling.nRawEncoderULINT</Name>
@@ -1952,18 +1896,18 @@ External Setpoint Generation:
 				<Type>UDINT</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[14].fbLimSwStatus.bLimitForwardEnable</Name>
+				<Name>Main.fbMotionArr[14].fbLimSwStatus.bLimitFwd</Name>
 				<Comment><![CDATA[ Hardware 
  NC Forward Limit Switch: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[14].fbLimSwStatus.bLimitBackwardEnable</Name>
+				<Name>Main.fbMotionArr[14].fbLimSwStatus.bLimitBwd</Name>
 				<Comment><![CDATA[ NC Backward Limit Switch: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[14].fbLimSwStatus.bLimitHome</Name>
+				<Name>Main.fbMotionArr[14].fbLimSwStatus.bHomeSensor</Name>
 				<Comment><![CDATA[ NO Home Switch: TRUE if at home]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
@@ -1971,10 +1915,6 @@ External Setpoint Generation:
 				<Name>Main.fbMotionArr[14].fbMotionInterlocksCommon.bHardwareEnable</Name>
 				<Comment><![CDATA[ NC STO Input: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
-			</Var>
-			<Var>
-				<Name>Main.fbMotionArr[15].fbMotionAxis.fbParMgrNc.fbNcParManager.nAxisId</Name>
-				<Type>UDINT</Type>
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[15].fbEncoderScaling.nRawEncoderULINT</Name>
@@ -2001,18 +1941,18 @@ External Setpoint Generation:
 				<Type>UDINT</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[15].fbLimSwStatus.bLimitForwardEnable</Name>
+				<Name>Main.fbMotionArr[15].fbLimSwStatus.bLimitFwd</Name>
 				<Comment><![CDATA[ Hardware 
  NC Forward Limit Switch: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[15].fbLimSwStatus.bLimitBackwardEnable</Name>
+				<Name>Main.fbMotionArr[15].fbLimSwStatus.bLimitBwd</Name>
 				<Comment><![CDATA[ NC Backward Limit Switch: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[15].fbLimSwStatus.bLimitHome</Name>
+				<Name>Main.fbMotionArr[15].fbLimSwStatus.bHomeSensor</Name>
 				<Comment><![CDATA[ NO Home Switch: TRUE if at home]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
@@ -2020,10 +1960,6 @@ External Setpoint Generation:
 				<Name>Main.fbMotionArr[15].fbMotionInterlocksCommon.bHardwareEnable</Name>
 				<Comment><![CDATA[ NC STO Input: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
-			</Var>
-			<Var>
-				<Name>Main.fbMotionArr[16].fbMotionAxis.fbParMgrNc.fbNcParManager.nAxisId</Name>
-				<Type>UDINT</Type>
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[16].fbEncoderScaling.nRawEncoderULINT</Name>
@@ -2050,18 +1986,18 @@ External Setpoint Generation:
 				<Type>UDINT</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[16].fbLimSwStatus.bLimitForwardEnable</Name>
+				<Name>Main.fbMotionArr[16].fbLimSwStatus.bLimitFwd</Name>
 				<Comment><![CDATA[ Hardware 
  NC Forward Limit Switch: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[16].fbLimSwStatus.bLimitBackwardEnable</Name>
+				<Name>Main.fbMotionArr[16].fbLimSwStatus.bLimitBwd</Name>
 				<Comment><![CDATA[ NC Backward Limit Switch: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[16].fbLimSwStatus.bLimitHome</Name>
+				<Name>Main.fbMotionArr[16].fbLimSwStatus.bHomeSensor</Name>
 				<Comment><![CDATA[ NO Home Switch: TRUE if at home]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
@@ -2069,10 +2005,6 @@ External Setpoint Generation:
 				<Name>Main.fbMotionArr[16].fbMotionInterlocksCommon.bHardwareEnable</Name>
 				<Comment><![CDATA[ NC STO Input: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
-			</Var>
-			<Var>
-				<Name>Main.fbMotionArr[17].fbMotionAxis.fbParMgrNc.fbNcParManager.nAxisId</Name>
-				<Type>UDINT</Type>
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[17].fbEncoderScaling.nRawEncoderULINT</Name>
@@ -2099,18 +2031,18 @@ External Setpoint Generation:
 				<Type>UDINT</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[17].fbLimSwStatus.bLimitForwardEnable</Name>
+				<Name>Main.fbMotionArr[17].fbLimSwStatus.bLimitFwd</Name>
 				<Comment><![CDATA[ Hardware 
  NC Forward Limit Switch: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[17].fbLimSwStatus.bLimitBackwardEnable</Name>
+				<Name>Main.fbMotionArr[17].fbLimSwStatus.bLimitBwd</Name>
 				<Comment><![CDATA[ NC Backward Limit Switch: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[17].fbLimSwStatus.bLimitHome</Name>
+				<Name>Main.fbMotionArr[17].fbLimSwStatus.bHomeSensor</Name>
 				<Comment><![CDATA[ NO Home Switch: TRUE if at home]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
@@ -2118,10 +2050,6 @@ External Setpoint Generation:
 				<Name>Main.fbMotionArr[17].fbMotionInterlocksCommon.bHardwareEnable</Name>
 				<Comment><![CDATA[ NC STO Input: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
-			</Var>
-			<Var>
-				<Name>Main.fbMotionArr[18].fbMotionAxis.fbParMgrNc.fbNcParManager.nAxisId</Name>
-				<Type>UDINT</Type>
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[18].fbEncoderScaling.nRawEncoderULINT</Name>
@@ -2148,18 +2076,18 @@ External Setpoint Generation:
 				<Type>UDINT</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[18].fbLimSwStatus.bLimitForwardEnable</Name>
+				<Name>Main.fbMotionArr[18].fbLimSwStatus.bLimitFwd</Name>
 				<Comment><![CDATA[ Hardware 
  NC Forward Limit Switch: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[18].fbLimSwStatus.bLimitBackwardEnable</Name>
+				<Name>Main.fbMotionArr[18].fbLimSwStatus.bLimitBwd</Name>
 				<Comment><![CDATA[ NC Backward Limit Switch: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[18].fbLimSwStatus.bLimitHome</Name>
+				<Name>Main.fbMotionArr[18].fbLimSwStatus.bHomeSensor</Name>
 				<Comment><![CDATA[ NO Home Switch: TRUE if at home]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
@@ -2167,10 +2095,6 @@ External Setpoint Generation:
 				<Name>Main.fbMotionArr[18].fbMotionInterlocksCommon.bHardwareEnable</Name>
 				<Comment><![CDATA[ NC STO Input: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
-			</Var>
-			<Var>
-				<Name>Main.fbMotionArr[19].fbMotionAxis.fbParMgrNc.fbNcParManager.nAxisId</Name>
-				<Type>UDINT</Type>
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[19].fbEncoderScaling.nRawEncoderULINT</Name>
@@ -2197,18 +2121,18 @@ External Setpoint Generation:
 				<Type>UDINT</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[19].fbLimSwStatus.bLimitForwardEnable</Name>
+				<Name>Main.fbMotionArr[19].fbLimSwStatus.bLimitFwd</Name>
 				<Comment><![CDATA[ Hardware 
  NC Forward Limit Switch: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[19].fbLimSwStatus.bLimitBackwardEnable</Name>
+				<Name>Main.fbMotionArr[19].fbLimSwStatus.bLimitBwd</Name>
 				<Comment><![CDATA[ NC Backward Limit Switch: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[19].fbLimSwStatus.bLimitHome</Name>
+				<Name>Main.fbMotionArr[19].fbLimSwStatus.bHomeSensor</Name>
 				<Comment><![CDATA[ NO Home Switch: TRUE if at home]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
@@ -2216,10 +2140,6 @@ External Setpoint Generation:
 				<Name>Main.fbMotionArr[19].fbMotionInterlocksCommon.bHardwareEnable</Name>
 				<Comment><![CDATA[ NC STO Input: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
-			</Var>
-			<Var>
-				<Name>Main.fbMotionArr[20].fbMotionAxis.fbParMgrNc.fbNcParManager.nAxisId</Name>
-				<Type>UDINT</Type>
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[20].fbEncoderScaling.nRawEncoderULINT</Name>
@@ -2246,18 +2166,18 @@ External Setpoint Generation:
 				<Type>UDINT</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[20].fbLimSwStatus.bLimitForwardEnable</Name>
+				<Name>Main.fbMotionArr[20].fbLimSwStatus.bLimitFwd</Name>
 				<Comment><![CDATA[ Hardware 
  NC Forward Limit Switch: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[20].fbLimSwStatus.bLimitBackwardEnable</Name>
+				<Name>Main.fbMotionArr[20].fbLimSwStatus.bLimitBwd</Name>
 				<Comment><![CDATA[ NC Backward Limit Switch: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[20].fbLimSwStatus.bLimitHome</Name>
+				<Name>Main.fbMotionArr[20].fbLimSwStatus.bHomeSensor</Name>
 				<Comment><![CDATA[ NO Home Switch: TRUE if at home]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
@@ -2265,10 +2185,6 @@ External Setpoint Generation:
 				<Name>Main.fbMotionArr[20].fbMotionInterlocksCommon.bHardwareEnable</Name>
 				<Comment><![CDATA[ NC STO Input: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
-			</Var>
-			<Var>
-				<Name>Main.fbMotionArr[21].fbMotionAxis.fbParMgrNc.fbNcParManager.nAxisId</Name>
-				<Type>UDINT</Type>
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[21].fbEncoderScaling.nRawEncoderULINT</Name>
@@ -2295,18 +2211,18 @@ External Setpoint Generation:
 				<Type>UDINT</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[21].fbLimSwStatus.bLimitForwardEnable</Name>
+				<Name>Main.fbMotionArr[21].fbLimSwStatus.bLimitFwd</Name>
 				<Comment><![CDATA[ Hardware 
  NC Forward Limit Switch: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[21].fbLimSwStatus.bLimitBackwardEnable</Name>
+				<Name>Main.fbMotionArr[21].fbLimSwStatus.bLimitBwd</Name>
 				<Comment><![CDATA[ NC Backward Limit Switch: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[21].fbLimSwStatus.bLimitHome</Name>
+				<Name>Main.fbMotionArr[21].fbLimSwStatus.bHomeSensor</Name>
 				<Comment><![CDATA[ NO Home Switch: TRUE if at home]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
@@ -2314,10 +2230,6 @@ External Setpoint Generation:
 				<Name>Main.fbMotionArr[21].fbMotionInterlocksCommon.bHardwareEnable</Name>
 				<Comment><![CDATA[ NC STO Input: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
-			</Var>
-			<Var>
-				<Name>Main.fbMotionArr[22].fbMotionAxis.fbParMgrNc.fbNcParManager.nAxisId</Name>
-				<Type>UDINT</Type>
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[22].fbEncoderScaling.nRawEncoderULINT</Name>
@@ -2344,18 +2256,18 @@ External Setpoint Generation:
 				<Type>UDINT</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[22].fbLimSwStatus.bLimitForwardEnable</Name>
+				<Name>Main.fbMotionArr[22].fbLimSwStatus.bLimitFwd</Name>
 				<Comment><![CDATA[ Hardware 
  NC Forward Limit Switch: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[22].fbLimSwStatus.bLimitBackwardEnable</Name>
+				<Name>Main.fbMotionArr[22].fbLimSwStatus.bLimitBwd</Name>
 				<Comment><![CDATA[ NC Backward Limit Switch: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[22].fbLimSwStatus.bLimitHome</Name>
+				<Name>Main.fbMotionArr[22].fbLimSwStatus.bHomeSensor</Name>
 				<Comment><![CDATA[ NO Home Switch: TRUE if at home]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
@@ -2363,10 +2275,6 @@ External Setpoint Generation:
 				<Name>Main.fbMotionArr[22].fbMotionInterlocksCommon.bHardwareEnable</Name>
 				<Comment><![CDATA[ NC STO Input: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
-			</Var>
-			<Var>
-				<Name>Main.fbMotionArr[23].fbMotionAxis.fbParMgrNc.fbNcParManager.nAxisId</Name>
-				<Type>UDINT</Type>
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[23].fbEncoderScaling.nRawEncoderULINT</Name>
@@ -2393,18 +2301,18 @@ External Setpoint Generation:
 				<Type>UDINT</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[23].fbLimSwStatus.bLimitForwardEnable</Name>
+				<Name>Main.fbMotionArr[23].fbLimSwStatus.bLimitFwd</Name>
 				<Comment><![CDATA[ Hardware 
  NC Forward Limit Switch: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[23].fbLimSwStatus.bLimitBackwardEnable</Name>
+				<Name>Main.fbMotionArr[23].fbLimSwStatus.bLimitBwd</Name>
 				<Comment><![CDATA[ NC Backward Limit Switch: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[23].fbLimSwStatus.bLimitHome</Name>
+				<Name>Main.fbMotionArr[23].fbLimSwStatus.bHomeSensor</Name>
 				<Comment><![CDATA[ NO Home Switch: TRUE if at home]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
@@ -2412,10 +2320,6 @@ External Setpoint Generation:
 				<Name>Main.fbMotionArr[23].fbMotionInterlocksCommon.bHardwareEnable</Name>
 				<Comment><![CDATA[ NC STO Input: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
-			</Var>
-			<Var>
-				<Name>Main.fbMotionArr[24].fbMotionAxis.fbParMgrNc.fbNcParManager.nAxisId</Name>
-				<Type>UDINT</Type>
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[24].fbEncoderScaling.nRawEncoderULINT</Name>
@@ -2442,18 +2346,18 @@ External Setpoint Generation:
 				<Type>UDINT</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[24].fbLimSwStatus.bLimitForwardEnable</Name>
+				<Name>Main.fbMotionArr[24].fbLimSwStatus.bLimitFwd</Name>
 				<Comment><![CDATA[ Hardware 
  NC Forward Limit Switch: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[24].fbLimSwStatus.bLimitBackwardEnable</Name>
+				<Name>Main.fbMotionArr[24].fbLimSwStatus.bLimitBwd</Name>
 				<Comment><![CDATA[ NC Backward Limit Switch: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[24].fbLimSwStatus.bLimitHome</Name>
+				<Name>Main.fbMotionArr[24].fbLimSwStatus.bHomeSensor</Name>
 				<Comment><![CDATA[ NO Home Switch: TRUE if at home]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
@@ -2461,10 +2365,6 @@ External Setpoint Generation:
 				<Name>Main.fbMotionArr[24].fbMotionInterlocksCommon.bHardwareEnable</Name>
 				<Comment><![CDATA[ NC STO Input: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
-			</Var>
-			<Var>
-				<Name>Main.fbMotionArr[25].fbMotionAxis.fbParMgrNc.fbNcParManager.nAxisId</Name>
-				<Type>UDINT</Type>
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[25].fbEncoderScaling.nRawEncoderULINT</Name>
@@ -2491,18 +2391,18 @@ External Setpoint Generation:
 				<Type>UDINT</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[25].fbLimSwStatus.bLimitForwardEnable</Name>
+				<Name>Main.fbMotionArr[25].fbLimSwStatus.bLimitFwd</Name>
 				<Comment><![CDATA[ Hardware 
  NC Forward Limit Switch: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[25].fbLimSwStatus.bLimitBackwardEnable</Name>
+				<Name>Main.fbMotionArr[25].fbLimSwStatus.bLimitBwd</Name>
 				<Comment><![CDATA[ NC Backward Limit Switch: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[25].fbLimSwStatus.bLimitHome</Name>
+				<Name>Main.fbMotionArr[25].fbLimSwStatus.bHomeSensor</Name>
 				<Comment><![CDATA[ NO Home Switch: TRUE if at home]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
@@ -2510,10 +2410,6 @@ External Setpoint Generation:
 				<Name>Main.fbMotionArr[25].fbMotionInterlocksCommon.bHardwareEnable</Name>
 				<Comment><![CDATA[ NC STO Input: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
-			</Var>
-			<Var>
-				<Name>Main.fbMotionArr[26].fbMotionAxis.fbParMgrNc.fbNcParManager.nAxisId</Name>
-				<Type>UDINT</Type>
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[26].fbEncoderScaling.nRawEncoderULINT</Name>
@@ -2540,18 +2436,18 @@ External Setpoint Generation:
 				<Type>UDINT</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[26].fbLimSwStatus.bLimitForwardEnable</Name>
+				<Name>Main.fbMotionArr[26].fbLimSwStatus.bLimitFwd</Name>
 				<Comment><![CDATA[ Hardware 
  NC Forward Limit Switch: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[26].fbLimSwStatus.bLimitBackwardEnable</Name>
+				<Name>Main.fbMotionArr[26].fbLimSwStatus.bLimitBwd</Name>
 				<Comment><![CDATA[ NC Backward Limit Switch: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[26].fbLimSwStatus.bLimitHome</Name>
+				<Name>Main.fbMotionArr[26].fbLimSwStatus.bHomeSensor</Name>
 				<Comment><![CDATA[ NO Home Switch: TRUE if at home]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
@@ -2559,10 +2455,6 @@ External Setpoint Generation:
 				<Name>Main.fbMotionArr[26].fbMotionInterlocksCommon.bHardwareEnable</Name>
 				<Comment><![CDATA[ NC STO Input: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
-			</Var>
-			<Var>
-				<Name>Main.fbMotionArr[27].fbMotionAxis.fbParMgrNc.fbNcParManager.nAxisId</Name>
-				<Type>UDINT</Type>
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[27].fbEncoderScaling.nRawEncoderULINT</Name>
@@ -2589,18 +2481,18 @@ External Setpoint Generation:
 				<Type>UDINT</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[27].fbLimSwStatus.bLimitForwardEnable</Name>
+				<Name>Main.fbMotionArr[27].fbLimSwStatus.bLimitFwd</Name>
 				<Comment><![CDATA[ Hardware 
  NC Forward Limit Switch: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[27].fbLimSwStatus.bLimitBackwardEnable</Name>
+				<Name>Main.fbMotionArr[27].fbLimSwStatus.bLimitBwd</Name>
 				<Comment><![CDATA[ NC Backward Limit Switch: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[27].fbLimSwStatus.bLimitHome</Name>
+				<Name>Main.fbMotionArr[27].fbLimSwStatus.bHomeSensor</Name>
 				<Comment><![CDATA[ NO Home Switch: TRUE if at home]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
@@ -2608,10 +2500,6 @@ External Setpoint Generation:
 				<Name>Main.fbMotionArr[27].fbMotionInterlocksCommon.bHardwareEnable</Name>
 				<Comment><![CDATA[ NC STO Input: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
-			</Var>
-			<Var>
-				<Name>Main.fbMotionArr[28].fbMotionAxis.fbParMgrNc.fbNcParManager.nAxisId</Name>
-				<Type>UDINT</Type>
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[28].fbEncoderScaling.nRawEncoderULINT</Name>
@@ -2638,18 +2526,18 @@ External Setpoint Generation:
 				<Type>UDINT</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[28].fbLimSwStatus.bLimitForwardEnable</Name>
+				<Name>Main.fbMotionArr[28].fbLimSwStatus.bLimitFwd</Name>
 				<Comment><![CDATA[ Hardware 
  NC Forward Limit Switch: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[28].fbLimSwStatus.bLimitBackwardEnable</Name>
+				<Name>Main.fbMotionArr[28].fbLimSwStatus.bLimitBwd</Name>
 				<Comment><![CDATA[ NC Backward Limit Switch: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[28].fbLimSwStatus.bLimitHome</Name>
+				<Name>Main.fbMotionArr[28].fbLimSwStatus.bHomeSensor</Name>
 				<Comment><![CDATA[ NO Home Switch: TRUE if at home]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
@@ -2657,10 +2545,6 @@ External Setpoint Generation:
 				<Name>Main.fbMotionArr[28].fbMotionInterlocksCommon.bHardwareEnable</Name>
 				<Comment><![CDATA[ NC STO Input: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
-			</Var>
-			<Var>
-				<Name>Main.fbMotionArr[29].fbMotionAxis.fbParMgrNc.fbNcParManager.nAxisId</Name>
-				<Type>UDINT</Type>
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[29].fbEncoderScaling.nRawEncoderULINT</Name>
@@ -2687,18 +2571,18 @@ External Setpoint Generation:
 				<Type>UDINT</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[29].fbLimSwStatus.bLimitForwardEnable</Name>
+				<Name>Main.fbMotionArr[29].fbLimSwStatus.bLimitFwd</Name>
 				<Comment><![CDATA[ Hardware 
  NC Forward Limit Switch: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[29].fbLimSwStatus.bLimitBackwardEnable</Name>
+				<Name>Main.fbMotionArr[29].fbLimSwStatus.bLimitBwd</Name>
 				<Comment><![CDATA[ NC Backward Limit Switch: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[29].fbLimSwStatus.bLimitHome</Name>
+				<Name>Main.fbMotionArr[29].fbLimSwStatus.bHomeSensor</Name>
 				<Comment><![CDATA[ NO Home Switch: TRUE if at home]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
@@ -2706,10 +2590,6 @@ External Setpoint Generation:
 				<Name>Main.fbMotionArr[29].fbMotionInterlocksCommon.bHardwareEnable</Name>
 				<Comment><![CDATA[ NC STO Input: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
-			</Var>
-			<Var>
-				<Name>Main.fbMotionArr[30].fbMotionAxis.fbParMgrNc.fbNcParManager.nAxisId</Name>
-				<Type>UDINT</Type>
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[30].fbEncoderScaling.nRawEncoderULINT</Name>
@@ -2736,18 +2616,18 @@ External Setpoint Generation:
 				<Type>UDINT</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[30].fbLimSwStatus.bLimitForwardEnable</Name>
+				<Name>Main.fbMotionArr[30].fbLimSwStatus.bLimitFwd</Name>
 				<Comment><![CDATA[ Hardware 
  NC Forward Limit Switch: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[30].fbLimSwStatus.bLimitBackwardEnable</Name>
+				<Name>Main.fbMotionArr[30].fbLimSwStatus.bLimitBwd</Name>
 				<Comment><![CDATA[ NC Backward Limit Switch: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[30].fbLimSwStatus.bLimitHome</Name>
+				<Name>Main.fbMotionArr[30].fbLimSwStatus.bHomeSensor</Name>
 				<Comment><![CDATA[ NO Home Switch: TRUE if at home]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
@@ -2755,10 +2635,6 @@ External Setpoint Generation:
 				<Name>Main.fbMotionArr[30].fbMotionInterlocksCommon.bHardwareEnable</Name>
 				<Comment><![CDATA[ NC STO Input: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
-			</Var>
-			<Var>
-				<Name>Main.fbMotionArr[31].fbMotionAxis.fbParMgrNc.fbNcParManager.nAxisId</Name>
-				<Type>UDINT</Type>
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[31].fbEncoderScaling.nRawEncoderULINT</Name>
@@ -2785,18 +2661,18 @@ External Setpoint Generation:
 				<Type>UDINT</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[31].fbLimSwStatus.bLimitForwardEnable</Name>
+				<Name>Main.fbMotionArr[31].fbLimSwStatus.bLimitFwd</Name>
 				<Comment><![CDATA[ Hardware 
  NC Forward Limit Switch: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[31].fbLimSwStatus.bLimitBackwardEnable</Name>
+				<Name>Main.fbMotionArr[31].fbLimSwStatus.bLimitBwd</Name>
 				<Comment><![CDATA[ NC Backward Limit Switch: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[31].fbLimSwStatus.bLimitHome</Name>
+				<Name>Main.fbMotionArr[31].fbLimSwStatus.bHomeSensor</Name>
 				<Comment><![CDATA[ NO Home Switch: TRUE if at home]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
@@ -2804,10 +2680,6 @@ External Setpoint Generation:
 				<Name>Main.fbMotionArr[31].fbMotionInterlocksCommon.bHardwareEnable</Name>
 				<Comment><![CDATA[ NC STO Input: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
-			</Var>
-			<Var>
-				<Name>Main.fbMotionArr[32].fbMotionAxis.fbParMgrNc.fbNcParManager.nAxisId</Name>
-				<Type>UDINT</Type>
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[32].fbEncoderScaling.nRawEncoderULINT</Name>
@@ -2834,18 +2706,18 @@ External Setpoint Generation:
 				<Type>UDINT</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[32].fbLimSwStatus.bLimitForwardEnable</Name>
+				<Name>Main.fbMotionArr[32].fbLimSwStatus.bLimitFwd</Name>
 				<Comment><![CDATA[ Hardware 
  NC Forward Limit Switch: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[32].fbLimSwStatus.bLimitBackwardEnable</Name>
+				<Name>Main.fbMotionArr[32].fbLimSwStatus.bLimitBwd</Name>
 				<Comment><![CDATA[ NC Backward Limit Switch: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[32].fbLimSwStatus.bLimitHome</Name>
+				<Name>Main.fbMotionArr[32].fbLimSwStatus.bHomeSensor</Name>
 				<Comment><![CDATA[ NO Home Switch: TRUE if at home]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
@@ -2853,10 +2725,6 @@ External Setpoint Generation:
 				<Name>Main.fbMotionArr[32].fbMotionInterlocksCommon.bHardwareEnable</Name>
 				<Comment><![CDATA[ NC STO Input: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
-			</Var>
-			<Var>
-				<Name>Main.fbMotionArr[33].fbMotionAxis.fbParMgrNc.fbNcParManager.nAxisId</Name>
-				<Type>UDINT</Type>
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[33].fbEncoderScaling.nRawEncoderULINT</Name>
@@ -2883,18 +2751,18 @@ External Setpoint Generation:
 				<Type>UDINT</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[33].fbLimSwStatus.bLimitForwardEnable</Name>
+				<Name>Main.fbMotionArr[33].fbLimSwStatus.bLimitFwd</Name>
 				<Comment><![CDATA[ Hardware 
  NC Forward Limit Switch: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[33].fbLimSwStatus.bLimitBackwardEnable</Name>
+				<Name>Main.fbMotionArr[33].fbLimSwStatus.bLimitBwd</Name>
 				<Comment><![CDATA[ NC Backward Limit Switch: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[33].fbLimSwStatus.bLimitHome</Name>
+				<Name>Main.fbMotionArr[33].fbLimSwStatus.bHomeSensor</Name>
 				<Comment><![CDATA[ NO Home Switch: TRUE if at home]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
@@ -2902,10 +2770,6 @@ External Setpoint Generation:
 				<Name>Main.fbMotionArr[33].fbMotionInterlocksCommon.bHardwareEnable</Name>
 				<Comment><![CDATA[ NC STO Input: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
-			</Var>
-			<Var>
-				<Name>Main.fbMotionArr[34].fbMotionAxis.fbParMgrNc.fbNcParManager.nAxisId</Name>
-				<Type>UDINT</Type>
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[34].fbEncoderScaling.nRawEncoderULINT</Name>
@@ -2932,18 +2796,18 @@ External Setpoint Generation:
 				<Type>UDINT</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[34].fbLimSwStatus.bLimitForwardEnable</Name>
+				<Name>Main.fbMotionArr[34].fbLimSwStatus.bLimitFwd</Name>
 				<Comment><![CDATA[ Hardware 
  NC Forward Limit Switch: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[34].fbLimSwStatus.bLimitBackwardEnable</Name>
+				<Name>Main.fbMotionArr[34].fbLimSwStatus.bLimitBwd</Name>
 				<Comment><![CDATA[ NC Backward Limit Switch: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[34].fbLimSwStatus.bLimitHome</Name>
+				<Name>Main.fbMotionArr[34].fbLimSwStatus.bHomeSensor</Name>
 				<Comment><![CDATA[ NO Home Switch: TRUE if at home]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
@@ -2951,10 +2815,6 @@ External Setpoint Generation:
 				<Name>Main.fbMotionArr[34].fbMotionInterlocksCommon.bHardwareEnable</Name>
 				<Comment><![CDATA[ NC STO Input: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
-			</Var>
-			<Var>
-				<Name>Main.fbMotionArr[35].fbMotionAxis.fbParMgrNc.fbNcParManager.nAxisId</Name>
-				<Type>UDINT</Type>
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[35].fbEncoderScaling.nRawEncoderULINT</Name>
@@ -2981,18 +2841,18 @@ External Setpoint Generation:
 				<Type>UDINT</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[35].fbLimSwStatus.bLimitForwardEnable</Name>
+				<Name>Main.fbMotionArr[35].fbLimSwStatus.bLimitFwd</Name>
 				<Comment><![CDATA[ Hardware 
  NC Forward Limit Switch: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[35].fbLimSwStatus.bLimitBackwardEnable</Name>
+				<Name>Main.fbMotionArr[35].fbLimSwStatus.bLimitBwd</Name>
 				<Comment><![CDATA[ NC Backward Limit Switch: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[35].fbLimSwStatus.bLimitHome</Name>
+				<Name>Main.fbMotionArr[35].fbLimSwStatus.bHomeSensor</Name>
 				<Comment><![CDATA[ NO Home Switch: TRUE if at home]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
@@ -3000,10 +2860,6 @@ External Setpoint Generation:
 				<Name>Main.fbMotionArr[35].fbMotionInterlocksCommon.bHardwareEnable</Name>
 				<Comment><![CDATA[ NC STO Input: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
-			</Var>
-			<Var>
-				<Name>Main.fbMotionArr[36].fbMotionAxis.fbParMgrNc.fbNcParManager.nAxisId</Name>
-				<Type>UDINT</Type>
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[36].fbEncoderScaling.nRawEncoderULINT</Name>
@@ -3030,18 +2886,18 @@ External Setpoint Generation:
 				<Type>UDINT</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[36].fbLimSwStatus.bLimitForwardEnable</Name>
+				<Name>Main.fbMotionArr[36].fbLimSwStatus.bLimitFwd</Name>
 				<Comment><![CDATA[ Hardware 
  NC Forward Limit Switch: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[36].fbLimSwStatus.bLimitBackwardEnable</Name>
+				<Name>Main.fbMotionArr[36].fbLimSwStatus.bLimitBwd</Name>
 				<Comment><![CDATA[ NC Backward Limit Switch: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[36].fbLimSwStatus.bLimitHome</Name>
+				<Name>Main.fbMotionArr[36].fbLimSwStatus.bHomeSensor</Name>
 				<Comment><![CDATA[ NO Home Switch: TRUE if at home]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
@@ -3049,10 +2905,6 @@ External Setpoint Generation:
 				<Name>Main.fbMotionArr[36].fbMotionInterlocksCommon.bHardwareEnable</Name>
 				<Comment><![CDATA[ NC STO Input: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
-			</Var>
-			<Var>
-				<Name>Main.fbMotionArr[37].fbMotionAxis.fbParMgrNc.fbNcParManager.nAxisId</Name>
-				<Type>UDINT</Type>
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[37].fbEncoderScaling.nRawEncoderULINT</Name>
@@ -3079,18 +2931,18 @@ External Setpoint Generation:
 				<Type>UDINT</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[37].fbLimSwStatus.bLimitForwardEnable</Name>
+				<Name>Main.fbMotionArr[37].fbLimSwStatus.bLimitFwd</Name>
 				<Comment><![CDATA[ Hardware 
  NC Forward Limit Switch: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[37].fbLimSwStatus.bLimitBackwardEnable</Name>
+				<Name>Main.fbMotionArr[37].fbLimSwStatus.bLimitBwd</Name>
 				<Comment><![CDATA[ NC Backward Limit Switch: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[37].fbLimSwStatus.bLimitHome</Name>
+				<Name>Main.fbMotionArr[37].fbLimSwStatus.bHomeSensor</Name>
 				<Comment><![CDATA[ NO Home Switch: TRUE if at home]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
@@ -3098,10 +2950,6 @@ External Setpoint Generation:
 				<Name>Main.fbMotionArr[37].fbMotionInterlocksCommon.bHardwareEnable</Name>
 				<Comment><![CDATA[ NC STO Input: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
-			</Var>
-			<Var>
-				<Name>Main.fbMotionArr[38].fbMotionAxis.fbParMgrNc.fbNcParManager.nAxisId</Name>
-				<Type>UDINT</Type>
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[38].fbEncoderScaling.nRawEncoderULINT</Name>
@@ -3128,18 +2976,18 @@ External Setpoint Generation:
 				<Type>UDINT</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[38].fbLimSwStatus.bLimitForwardEnable</Name>
+				<Name>Main.fbMotionArr[38].fbLimSwStatus.bLimitFwd</Name>
 				<Comment><![CDATA[ Hardware 
  NC Forward Limit Switch: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[38].fbLimSwStatus.bLimitBackwardEnable</Name>
+				<Name>Main.fbMotionArr[38].fbLimSwStatus.bLimitBwd</Name>
 				<Comment><![CDATA[ NC Backward Limit Switch: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[38].fbLimSwStatus.bLimitHome</Name>
+				<Name>Main.fbMotionArr[38].fbLimSwStatus.bHomeSensor</Name>
 				<Comment><![CDATA[ NO Home Switch: TRUE if at home]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
@@ -3147,10 +2995,6 @@ External Setpoint Generation:
 				<Name>Main.fbMotionArr[38].fbMotionInterlocksCommon.bHardwareEnable</Name>
 				<Comment><![CDATA[ NC STO Input: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
-			</Var>
-			<Var>
-				<Name>Main.fbMotionArr[39].fbMotionAxis.fbParMgrNc.fbNcParManager.nAxisId</Name>
-				<Type>UDINT</Type>
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[39].fbEncoderScaling.nRawEncoderULINT</Name>
@@ -3177,18 +3021,18 @@ External Setpoint Generation:
 				<Type>UDINT</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[39].fbLimSwStatus.bLimitForwardEnable</Name>
+				<Name>Main.fbMotionArr[39].fbLimSwStatus.bLimitFwd</Name>
 				<Comment><![CDATA[ Hardware 
  NC Forward Limit Switch: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[39].fbLimSwStatus.bLimitBackwardEnable</Name>
+				<Name>Main.fbMotionArr[39].fbLimSwStatus.bLimitBwd</Name>
 				<Comment><![CDATA[ NC Backward Limit Switch: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[39].fbLimSwStatus.bLimitHome</Name>
+				<Name>Main.fbMotionArr[39].fbLimSwStatus.bHomeSensor</Name>
 				<Comment><![CDATA[ NO Home Switch: TRUE if at home]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
@@ -3196,10 +3040,6 @@ External Setpoint Generation:
 				<Name>Main.fbMotionArr[39].fbMotionInterlocksCommon.bHardwareEnable</Name>
 				<Comment><![CDATA[ NC STO Input: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
-			</Var>
-			<Var>
-				<Name>Main.fbMotionArr[40].fbMotionAxis.fbParMgrNc.fbNcParManager.nAxisId</Name>
-				<Type>UDINT</Type>
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[40].fbEncoderScaling.nRawEncoderULINT</Name>
@@ -3226,18 +3066,18 @@ External Setpoint Generation:
 				<Type>UDINT</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[40].fbLimSwStatus.bLimitForwardEnable</Name>
+				<Name>Main.fbMotionArr[40].fbLimSwStatus.bLimitFwd</Name>
 				<Comment><![CDATA[ Hardware 
  NC Forward Limit Switch: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[40].fbLimSwStatus.bLimitBackwardEnable</Name>
+				<Name>Main.fbMotionArr[40].fbLimSwStatus.bLimitBwd</Name>
 				<Comment><![CDATA[ NC Backward Limit Switch: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[40].fbLimSwStatus.bLimitHome</Name>
+				<Name>Main.fbMotionArr[40].fbLimSwStatus.bHomeSensor</Name>
 				<Comment><![CDATA[ NO Home Switch: TRUE if at home]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
@@ -3245,10 +3085,6 @@ External Setpoint Generation:
 				<Name>Main.fbMotionArr[40].fbMotionInterlocksCommon.bHardwareEnable</Name>
 				<Comment><![CDATA[ NC STO Input: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
-			</Var>
-			<Var>
-				<Name>Main.fbMotionArr[41].fbMotionAxis.fbParMgrNc.fbNcParManager.nAxisId</Name>
-				<Type>UDINT</Type>
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[41].fbEncoderScaling.nRawEncoderULINT</Name>
@@ -3275,18 +3111,18 @@ External Setpoint Generation:
 				<Type>UDINT</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[41].fbLimSwStatus.bLimitForwardEnable</Name>
+				<Name>Main.fbMotionArr[41].fbLimSwStatus.bLimitFwd</Name>
 				<Comment><![CDATA[ Hardware 
  NC Forward Limit Switch: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[41].fbLimSwStatus.bLimitBackwardEnable</Name>
+				<Name>Main.fbMotionArr[41].fbLimSwStatus.bLimitBwd</Name>
 				<Comment><![CDATA[ NC Backward Limit Switch: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[41].fbLimSwStatus.bLimitHome</Name>
+				<Name>Main.fbMotionArr[41].fbLimSwStatus.bHomeSensor</Name>
 				<Comment><![CDATA[ NO Home Switch: TRUE if at home]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
@@ -3294,10 +3130,6 @@ External Setpoint Generation:
 				<Name>Main.fbMotionArr[41].fbMotionInterlocksCommon.bHardwareEnable</Name>
 				<Comment><![CDATA[ NC STO Input: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
-			</Var>
-			<Var>
-				<Name>Main.fbMotionArr[42].fbMotionAxis.fbParMgrNc.fbNcParManager.nAxisId</Name>
-				<Type>UDINT</Type>
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[42].fbEncoderScaling.nRawEncoderULINT</Name>
@@ -3324,18 +3156,18 @@ External Setpoint Generation:
 				<Type>UDINT</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[42].fbLimSwStatus.bLimitForwardEnable</Name>
+				<Name>Main.fbMotionArr[42].fbLimSwStatus.bLimitFwd</Name>
 				<Comment><![CDATA[ Hardware 
  NC Forward Limit Switch: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[42].fbLimSwStatus.bLimitBackwardEnable</Name>
+				<Name>Main.fbMotionArr[42].fbLimSwStatus.bLimitBwd</Name>
 				<Comment><![CDATA[ NC Backward Limit Switch: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[42].fbLimSwStatus.bLimitHome</Name>
+				<Name>Main.fbMotionArr[42].fbLimSwStatus.bHomeSensor</Name>
 				<Comment><![CDATA[ NO Home Switch: TRUE if at home]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
@@ -3343,10 +3175,6 @@ External Setpoint Generation:
 				<Name>Main.fbMotionArr[42].fbMotionInterlocksCommon.bHardwareEnable</Name>
 				<Comment><![CDATA[ NC STO Input: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
-			</Var>
-			<Var>
-				<Name>Main.fbMotionArr[43].fbMotionAxis.fbParMgrNc.fbNcParManager.nAxisId</Name>
-				<Type>UDINT</Type>
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[43].fbEncoderScaling.nRawEncoderULINT</Name>
@@ -3373,18 +3201,18 @@ External Setpoint Generation:
 				<Type>UDINT</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[43].fbLimSwStatus.bLimitForwardEnable</Name>
+				<Name>Main.fbMotionArr[43].fbLimSwStatus.bLimitFwd</Name>
 				<Comment><![CDATA[ Hardware 
  NC Forward Limit Switch: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[43].fbLimSwStatus.bLimitBackwardEnable</Name>
+				<Name>Main.fbMotionArr[43].fbLimSwStatus.bLimitBwd</Name>
 				<Comment><![CDATA[ NC Backward Limit Switch: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[43].fbLimSwStatus.bLimitHome</Name>
+				<Name>Main.fbMotionArr[43].fbLimSwStatus.bHomeSensor</Name>
 				<Comment><![CDATA[ NO Home Switch: TRUE if at home]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
@@ -3392,10 +3220,6 @@ External Setpoint Generation:
 				<Name>Main.fbMotionArr[43].fbMotionInterlocksCommon.bHardwareEnable</Name>
 				<Comment><![CDATA[ NC STO Input: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
-			</Var>
-			<Var>
-				<Name>Main.fbMotionArr[44].fbMotionAxis.fbParMgrNc.fbNcParManager.nAxisId</Name>
-				<Type>UDINT</Type>
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[44].fbEncoderScaling.nRawEncoderULINT</Name>
@@ -3422,18 +3246,18 @@ External Setpoint Generation:
 				<Type>UDINT</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[44].fbLimSwStatus.bLimitForwardEnable</Name>
+				<Name>Main.fbMotionArr[44].fbLimSwStatus.bLimitFwd</Name>
 				<Comment><![CDATA[ Hardware 
  NC Forward Limit Switch: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[44].fbLimSwStatus.bLimitBackwardEnable</Name>
+				<Name>Main.fbMotionArr[44].fbLimSwStatus.bLimitBwd</Name>
 				<Comment><![CDATA[ NC Backward Limit Switch: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[44].fbLimSwStatus.bLimitHome</Name>
+				<Name>Main.fbMotionArr[44].fbLimSwStatus.bHomeSensor</Name>
 				<Comment><![CDATA[ NO Home Switch: TRUE if at home]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
@@ -3441,10 +3265,6 @@ External Setpoint Generation:
 				<Name>Main.fbMotionArr[44].fbMotionInterlocksCommon.bHardwareEnable</Name>
 				<Comment><![CDATA[ NC STO Input: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
-			</Var>
-			<Var>
-				<Name>Main.fbMotionArr[45].fbMotionAxis.fbParMgrNc.fbNcParManager.nAxisId</Name>
-				<Type>UDINT</Type>
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[45].fbEncoderScaling.nRawEncoderULINT</Name>
@@ -3471,18 +3291,18 @@ External Setpoint Generation:
 				<Type>UDINT</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[45].fbLimSwStatus.bLimitForwardEnable</Name>
+				<Name>Main.fbMotionArr[45].fbLimSwStatus.bLimitFwd</Name>
 				<Comment><![CDATA[ Hardware 
  NC Forward Limit Switch: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[45].fbLimSwStatus.bLimitBackwardEnable</Name>
+				<Name>Main.fbMotionArr[45].fbLimSwStatus.bLimitBwd</Name>
 				<Comment><![CDATA[ NC Backward Limit Switch: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[45].fbLimSwStatus.bLimitHome</Name>
+				<Name>Main.fbMotionArr[45].fbLimSwStatus.bHomeSensor</Name>
 				<Comment><![CDATA[ NO Home Switch: TRUE if at home]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
@@ -3490,10 +3310,6 @@ External Setpoint Generation:
 				<Name>Main.fbMotionArr[45].fbMotionInterlocksCommon.bHardwareEnable</Name>
 				<Comment><![CDATA[ NC STO Input: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
-			</Var>
-			<Var>
-				<Name>Main.fbMotionArr[46].fbMotionAxis.fbParMgrNc.fbNcParManager.nAxisId</Name>
-				<Type>UDINT</Type>
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[46].fbEncoderScaling.nRawEncoderULINT</Name>
@@ -3520,18 +3336,18 @@ External Setpoint Generation:
 				<Type>UDINT</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[46].fbLimSwStatus.bLimitForwardEnable</Name>
+				<Name>Main.fbMotionArr[46].fbLimSwStatus.bLimitFwd</Name>
 				<Comment><![CDATA[ Hardware 
  NC Forward Limit Switch: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[46].fbLimSwStatus.bLimitBackwardEnable</Name>
+				<Name>Main.fbMotionArr[46].fbLimSwStatus.bLimitBwd</Name>
 				<Comment><![CDATA[ NC Backward Limit Switch: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[46].fbLimSwStatus.bLimitHome</Name>
+				<Name>Main.fbMotionArr[46].fbLimSwStatus.bHomeSensor</Name>
 				<Comment><![CDATA[ NO Home Switch: TRUE if at home]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
@@ -3539,10 +3355,6 @@ External Setpoint Generation:
 				<Name>Main.fbMotionArr[46].fbMotionInterlocksCommon.bHardwareEnable</Name>
 				<Comment><![CDATA[ NC STO Input: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
-			</Var>
-			<Var>
-				<Name>Main.fbMotionArr[47].fbMotionAxis.fbParMgrNc.fbNcParManager.nAxisId</Name>
-				<Type>UDINT</Type>
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[47].fbEncoderScaling.nRawEncoderULINT</Name>
@@ -3569,18 +3381,18 @@ External Setpoint Generation:
 				<Type>UDINT</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[47].fbLimSwStatus.bLimitForwardEnable</Name>
+				<Name>Main.fbMotionArr[47].fbLimSwStatus.bLimitFwd</Name>
 				<Comment><![CDATA[ Hardware 
  NC Forward Limit Switch: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[47].fbLimSwStatus.bLimitBackwardEnable</Name>
+				<Name>Main.fbMotionArr[47].fbLimSwStatus.bLimitBwd</Name>
 				<Comment><![CDATA[ NC Backward Limit Switch: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[47].fbLimSwStatus.bLimitHome</Name>
+				<Name>Main.fbMotionArr[47].fbLimSwStatus.bHomeSensor</Name>
 				<Comment><![CDATA[ NO Home Switch: TRUE if at home]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
@@ -3588,10 +3400,6 @@ External Setpoint Generation:
 				<Name>Main.fbMotionArr[47].fbMotionInterlocksCommon.bHardwareEnable</Name>
 				<Comment><![CDATA[ NC STO Input: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
-			</Var>
-			<Var>
-				<Name>Main.fbMotionArr[48].fbMotionAxis.fbParMgrNc.fbNcParManager.nAxisId</Name>
-				<Type>UDINT</Type>
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[48].fbEncoderScaling.nRawEncoderULINT</Name>
@@ -3618,18 +3426,18 @@ External Setpoint Generation:
 				<Type>UDINT</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[48].fbLimSwStatus.bLimitForwardEnable</Name>
+				<Name>Main.fbMotionArr[48].fbLimSwStatus.bLimitFwd</Name>
 				<Comment><![CDATA[ Hardware 
  NC Forward Limit Switch: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[48].fbLimSwStatus.bLimitBackwardEnable</Name>
+				<Name>Main.fbMotionArr[48].fbLimSwStatus.bLimitBwd</Name>
 				<Comment><![CDATA[ NC Backward Limit Switch: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[48].fbLimSwStatus.bLimitHome</Name>
+				<Name>Main.fbMotionArr[48].fbLimSwStatus.bHomeSensor</Name>
 				<Comment><![CDATA[ NO Home Switch: TRUE if at home]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
@@ -3637,10 +3445,6 @@ External Setpoint Generation:
 				<Name>Main.fbMotionArr[48].fbMotionInterlocksCommon.bHardwareEnable</Name>
 				<Comment><![CDATA[ NC STO Input: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
-			</Var>
-			<Var>
-				<Name>Main.fbMotionArr[49].fbMotionAxis.fbParMgrNc.fbNcParManager.nAxisId</Name>
-				<Type>UDINT</Type>
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[49].fbEncoderScaling.nRawEncoderULINT</Name>
@@ -3667,18 +3471,18 @@ External Setpoint Generation:
 				<Type>UDINT</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[49].fbLimSwStatus.bLimitForwardEnable</Name>
+				<Name>Main.fbMotionArr[49].fbLimSwStatus.bLimitFwd</Name>
 				<Comment><![CDATA[ Hardware 
  NC Forward Limit Switch: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[49].fbLimSwStatus.bLimitBackwardEnable</Name>
+				<Name>Main.fbMotionArr[49].fbLimSwStatus.bLimitBwd</Name>
 				<Comment><![CDATA[ NC Backward Limit Switch: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[49].fbLimSwStatus.bLimitHome</Name>
+				<Name>Main.fbMotionArr[49].fbLimSwStatus.bHomeSensor</Name>
 				<Comment><![CDATA[ NO Home Switch: TRUE if at home]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
@@ -3686,10 +3490,6 @@ External Setpoint Generation:
 				<Name>Main.fbMotionArr[49].fbMotionInterlocksCommon.bHardwareEnable</Name>
 				<Comment><![CDATA[ NC STO Input: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
-			</Var>
-			<Var>
-				<Name>Main.fbMotionArr[50].fbMotionAxis.fbParMgrNc.fbNcParManager.nAxisId</Name>
-				<Type>UDINT</Type>
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[50].fbEncoderScaling.nRawEncoderULINT</Name>
@@ -3716,18 +3516,18 @@ External Setpoint Generation:
 				<Type>UDINT</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[50].fbLimSwStatus.bLimitForwardEnable</Name>
+				<Name>Main.fbMotionArr[50].fbLimSwStatus.bLimitFwd</Name>
 				<Comment><![CDATA[ Hardware 
  NC Forward Limit Switch: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[50].fbLimSwStatus.bLimitBackwardEnable</Name>
+				<Name>Main.fbMotionArr[50].fbLimSwStatus.bLimitBwd</Name>
 				<Comment><![CDATA[ NC Backward Limit Switch: TRUE if ok to move]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
 			<Var>
-				<Name>Main.fbMotionArr[50].fbLimSwStatus.bLimitHome</Name>
+				<Name>Main.fbMotionArr[50].fbLimSwStatus.bHomeSensor</Name>
 				<Comment><![CDATA[ NO Home Switch: TRUE if at home]]></Comment>
 				<Type>BOOL</Type>
 			</Var>
