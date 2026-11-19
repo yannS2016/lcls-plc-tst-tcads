@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TcPlcObject Version="1.1.0.1" ProductVersion="3.1.4026.12">
+  <GVL Name="GVL_Constants" Id="{579ac097-7297-47ee-8269-bf9f8c6d9d30}">
+    <Declaration><![CDATA[{attribute 'qualified_only'}
+VAR_GLOBAL CONSTANT
+	nNumberOfAxes : UINT := 2;
+END_VAR]]></Declaration>
+  </GVL>
+</TcPlcObject>

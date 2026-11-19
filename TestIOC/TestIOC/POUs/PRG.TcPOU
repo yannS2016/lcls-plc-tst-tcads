@@ -1,0 +1,117 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TcPlcObject Version="1.1.0.1" ProductVersion="3.1.4026.12">
+  <POU Name="PRG" Id="{f907451c-b6fb-4678-b570-7cec66082252}" SpecialFunc="None">
+    <Declaration><![CDATA[PROGRAM PRG
+VAR
+	fbPersistentDataStorage : LCLS_Tc_DevABs.FB_PersistentDataStorage;	
+
+	{attribute 'pytmc' := '
+		pv: TST:UM:MMS
+		io: io
+	    nc-optional: true
+		axis-link: GVL_Axes.Axes[1], GVL_Axes.Axes[2]
+		expand-names: 01, 02
+	'}
+	{attribute 'TcLinkTo' := '
+		[1].fbLimSwStatus.bLimitFwd  := TIIB[Term 2 (EL7041)]^STM Status^Status^Digital input 1;
+		[1].fbLimSwStatus.bLimitBwd := TIIB[Term 2 (EL7041)]^STM Status^Status^Digital input 2;
+		[1].fbMotionAxis.fbBrake.bBrakeRelease := TIIB[Term 14 (EL2004)]^Channel 1^Output;
+		[1].fbEncoderScaling.nRawEncoderULINT  := TIIB[Term 13 (EL5042)]^FB Inputs Channel 1^Position
+	'}
+	afbMotionStage : ARRAY[1..GVL_Constants.nNumberOfAxes] OF FB_MotionStageNc[
+		(AxisRef := GVL_Axes.Axes[1], iPersistentDataStorage := fbPersistentDataStorage, sName := 'Y'),
+		(AxisRef := GVL_Axes.Axes[2], iPersistentDataStorage := fbPersistentDataStorage, sName := 'Z')
+	];
+	 // Y motor (state select).
+    aiMotionStage :  ARRAY[1..MotionConstants.MAX_STATE_MOTORS] OF I_MotionStage
+                        := [afbMotionStage[1]];
+						
+    astPositionState : ARRAY[1..MotionConstants.MAX_STATE_MOTORS]
+                         OF ARRAY[1..GeneralConstants.MAX_STATES] OF ST_PositionState;
+
+    // PMPS plumbing: fast-fault output, arbiter, and the DB reader.
+    eStateSet : E_State;
+    eStateGet: E_State;
+    fbFFHWO          	:  FB_HardwareFFOutput;
+    fbSubSysIO       	:  FB_DummyArbIO;
+    fbArbiter        	:  FB_Arbiter(1);
+
+    fbStandardPMPSDB : FB_Standard_PMPSDB(
+        sPlcName  := 'plc-tst-mkr',
+        sDirectory := '/home/ecs-user/pmpsdb/',
+        io_fbFFHWO:=fbFFHWO
+    );
+
+    sDeviceName    : STRING := 'TST:REF';
+    sTransitionKey : STRING := 'TST:REF-TRANSITION';
+
+    // One PMPS configurator per state slot. Each writes its slot once in
+    // FB_CC_StatePMPSConfig.CallAfterInit; no cyclic tick is needed.
+    stDefault : ST_PositionState := (bMoveOk := TRUE, bValid := TRUE, bUseRawCounts := FALSE);
+	afbStatePMPS : ARRAY[1..6] OF FB_CC_StatePMPSConfig[
+		(stPositionState := astPositionState[1][E_WFS_States.OUT], stDefault := stDefault,
+		 fPosition := -13.80, sPmpsState := 'TST-WFS:WFS-OUT'),
+		(stPositionState := astPositionState[1][E_WFS_States.TARGET1], stDefault := stDefault,
+		 fPosition := -94.00, sPmpsState := 'TST-WFS:WFS-TARGET1'),
+		(stPositionState := astPositionState[1][E_WFS_States.TARGET2], stDefault := stDefault,
+		 fPosition := -82.755, sPmpsState := 'TST-WFS:WFS-TARGET2'),
+		(stPositionState := astPositionState[1][E_WFS_States.TARGET3], stDefault := stDefault,
+		 fPosition := -68.38, sPmpsState := 'TST-WFS:WFS-TARGET3'),
+		(stPositionState := astPositionState[1][E_WFS_States.TARGET4], stDefault := stDefault,
+		 fPosition := -54.004, sPmpsState := 'TST-WFS:WFS-TARGET4'),
+		(stPositionState := astPositionState[1][E_WFS_States.TARGET5], stDefault := stDefault,
+		 fPosition := -39.629, sPmpsState := 'TST-WFS:WFS-TARGET5')
+	];
+
+    // The device. All dependencies are passed through FB_Init.
+    {attribute 'pytmc' := 'pv: TST:Y'}
+    fbWFS : FB_WFS(
+        aiMotionStage    := aiMotionStage,
+        astPositionState := astPositionState,
+        fbFFHWO          := fbFFHWO,
+        fbArbiter        := fbArbiter,
+        bFileReaderBusy  := MOTION_GVL.fbPmpsFileReader.bBusy,
+        bFileReaderError := MOTION_GVL.fbPmpsFileReader.bError,
+        sDeviceName      := sDeviceName,
+        sTransitionKey   := sTransitionKey,
+        bEnableBeamParams     := TRUE,
+        bEnablePositionLimits := TRUE,
+        bReadDBNow            := FALSE
+    );
+		
+    bInitialized : BOOL := TRUE;
+    nIndex : UDINT;	
+END_VAR
+]]></Declaration>
+    <Implementation>
+      <ST><![CDATA[IF bInitialized THEN
+    FOR nIndex := 1 TO MotionConstants.MAX_STATE_MOTORS DO
+        afbMotionStage[nIndex].SetModeEnableLimits(
+            LimBackward    := TRUE,
+            LimForward     := TRUE,
+            HomeEnable     := FALSE,
+            BrakeMode      := E_StageBrakeMode.IF_ENABLED,
+            EnableMode     := E_StageEnableMode.DURING_MOTION,
+            HomeMode       := E_EpicsHomeCmd.LOW_LIMIT,
+            UserEnable     := TRUE,
+            HardwareEnable := TRUE
+        );
+        afbMotionStage[nIndex].SetVelocity(Velocity:=15.5);
+    END_FOR
+    bInitialized := FALSE;
+END_IF
+
+fbStandardPMPSDB(bEnable:=TRUE);
+fbWFS();
+
+FOR nIndex := 1 TO MotionConstants.MAX_STATE_MOTORS DO
+    afbMotionStage[nIndex]();
+END_FOR
+
+fbSubSysIO(LA := fbArbiter, FFO := fbFFHWO);
+fbFFHWO.Execute();
+
+fbPersistentDataStorage();]]></ST>
+    </Implementation>
+  </POU>
+</TcPlcObject>
