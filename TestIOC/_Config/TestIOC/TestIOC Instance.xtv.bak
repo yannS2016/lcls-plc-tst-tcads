@@ -982,7 +982,7 @@ External Setpoint Generation:
 			</Relations>
 		</DataType>
 	</DataTypes>
-	<Instance TmcHash="{C0F8DEEC-F7B3-9F26-DC59-F9071DE19380}">
+	<Instance TmcHash="{A41C14E9-BDD7-F55A-1FB3-25B9E037ED6E}">
 		<Vars VarGrpType="1">
 			<Name>PlcTask Inputs</Name>
 			<Var>
@@ -1288,6 +1288,7 @@ External Setpoint Generation:
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[1].fbEncoderScaling.nRawEncoderULINT</Name>
+				<Comment><![CDATA[ Raw encoder IO for ULINT]]></Comment>
 				<Type>ULINT</Type>
 			</Var>
 			<Var>
@@ -1302,12 +1303,12 @@ External Setpoint Generation:
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[1].fbEncoderScaling.nRawEncoderDINT</Name>
-				<Comment><![CDATA[ Raw encoder IO for INT (EL5072 LVDT)]]></Comment>
+				<Comment><![CDATA[ Raw encoder IO for DINT (EL5072 LVDT)]]></Comment>
 				<Type>DINT</Type>
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[1].fbEncoderScaling.nRawEncoderUDINT</Name>
-				<Comment><![CDATA[ Raw encoder IO for INT (EL7062)]]></Comment>
+				<Comment><![CDATA[ Raw encoder IO for UDINT (EL7062)]]></Comment>
 				<Type>UDINT</Type>
 			</Var>
 			<Var>
@@ -1333,6 +1334,7 @@ External Setpoint Generation:
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[2].fbEncoderScaling.nRawEncoderULINT</Name>
+				<Comment><![CDATA[ Raw encoder IO for ULINT]]></Comment>
 				<Type>ULINT</Type>
 			</Var>
 			<Var>
@@ -1347,12 +1349,12 @@ External Setpoint Generation:
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[2].fbEncoderScaling.nRawEncoderDINT</Name>
-				<Comment><![CDATA[ Raw encoder IO for INT (EL5072 LVDT)]]></Comment>
+				<Comment><![CDATA[ Raw encoder IO for DINT (EL5072 LVDT)]]></Comment>
 				<Type>DINT</Type>
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[2].fbEncoderScaling.nRawEncoderUDINT</Name>
-				<Comment><![CDATA[ Raw encoder IO for INT (EL7062)]]></Comment>
+				<Comment><![CDATA[ Raw encoder IO for UDINT (EL7062)]]></Comment>
 				<Type>UDINT</Type>
 			</Var>
 			<Var>
@@ -1378,6 +1380,7 @@ External Setpoint Generation:
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[3].fbEncoderScaling.nRawEncoderULINT</Name>
+				<Comment><![CDATA[ Raw encoder IO for ULINT]]></Comment>
 				<Type>ULINT</Type>
 			</Var>
 			<Var>
@@ -1392,12 +1395,12 @@ External Setpoint Generation:
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[3].fbEncoderScaling.nRawEncoderDINT</Name>
-				<Comment><![CDATA[ Raw encoder IO for INT (EL5072 LVDT)]]></Comment>
+				<Comment><![CDATA[ Raw encoder IO for DINT (EL5072 LVDT)]]></Comment>
 				<Type>DINT</Type>
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[3].fbEncoderScaling.nRawEncoderUDINT</Name>
-				<Comment><![CDATA[ Raw encoder IO for INT (EL7062)]]></Comment>
+				<Comment><![CDATA[ Raw encoder IO for UDINT (EL7062)]]></Comment>
 				<Type>UDINT</Type>
 			</Var>
 			<Var>
@@ -1423,6 +1426,7 @@ External Setpoint Generation:
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[4].fbEncoderScaling.nRawEncoderULINT</Name>
+				<Comment><![CDATA[ Raw encoder IO for ULINT]]></Comment>
 				<Type>ULINT</Type>
 			</Var>
 			<Var>
@@ -1437,12 +1441,12 @@ External Setpoint Generation:
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[4].fbEncoderScaling.nRawEncoderDINT</Name>
-				<Comment><![CDATA[ Raw encoder IO for INT (EL5072 LVDT)]]></Comment>
+				<Comment><![CDATA[ Raw encoder IO for DINT (EL5072 LVDT)]]></Comment>
 				<Type>DINT</Type>
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[4].fbEncoderScaling.nRawEncoderUDINT</Name>
-				<Comment><![CDATA[ Raw encoder IO for INT (EL7062)]]></Comment>
+				<Comment><![CDATA[ Raw encoder IO for UDINT (EL7062)]]></Comment>
 				<Type>UDINT</Type>
 			</Var>
 			<Var>
@@ -1468,6 +1472,7 @@ External Setpoint Generation:
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[5].fbEncoderScaling.nRawEncoderULINT</Name>
+				<Comment><![CDATA[ Raw encoder IO for ULINT]]></Comment>
 				<Type>ULINT</Type>
 			</Var>
 			<Var>
@@ -1482,12 +1487,12 @@ External Setpoint Generation:
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[5].fbEncoderScaling.nRawEncoderDINT</Name>
-				<Comment><![CDATA[ Raw encoder IO for INT (EL5072 LVDT)]]></Comment>
+				<Comment><![CDATA[ Raw encoder IO for DINT (EL5072 LVDT)]]></Comment>
 				<Type>DINT</Type>
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[5].fbEncoderScaling.nRawEncoderUDINT</Name>
-				<Comment><![CDATA[ Raw encoder IO for INT (EL7062)]]></Comment>
+				<Comment><![CDATA[ Raw encoder IO for UDINT (EL7062)]]></Comment>
 				<Type>UDINT</Type>
 			</Var>
 			<Var>
@@ -1513,6 +1518,7 @@ External Setpoint Generation:
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[6].fbEncoderScaling.nRawEncoderULINT</Name>
+				<Comment><![CDATA[ Raw encoder IO for ULINT]]></Comment>
 				<Type>ULINT</Type>
 			</Var>
 			<Var>
@@ -1527,12 +1533,12 @@ External Setpoint Generation:
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[6].fbEncoderScaling.nRawEncoderDINT</Name>
-				<Comment><![CDATA[ Raw encoder IO for INT (EL5072 LVDT)]]></Comment>
+				<Comment><![CDATA[ Raw encoder IO for DINT (EL5072 LVDT)]]></Comment>
 				<Type>DINT</Type>
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[6].fbEncoderScaling.nRawEncoderUDINT</Name>
-				<Comment><![CDATA[ Raw encoder IO for INT (EL7062)]]></Comment>
+				<Comment><![CDATA[ Raw encoder IO for UDINT (EL7062)]]></Comment>
 				<Type>UDINT</Type>
 			</Var>
 			<Var>
@@ -1558,6 +1564,7 @@ External Setpoint Generation:
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[7].fbEncoderScaling.nRawEncoderULINT</Name>
+				<Comment><![CDATA[ Raw encoder IO for ULINT]]></Comment>
 				<Type>ULINT</Type>
 			</Var>
 			<Var>
@@ -1572,12 +1579,12 @@ External Setpoint Generation:
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[7].fbEncoderScaling.nRawEncoderDINT</Name>
-				<Comment><![CDATA[ Raw encoder IO for INT (EL5072 LVDT)]]></Comment>
+				<Comment><![CDATA[ Raw encoder IO for DINT (EL5072 LVDT)]]></Comment>
 				<Type>DINT</Type>
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[7].fbEncoderScaling.nRawEncoderUDINT</Name>
-				<Comment><![CDATA[ Raw encoder IO for INT (EL7062)]]></Comment>
+				<Comment><![CDATA[ Raw encoder IO for UDINT (EL7062)]]></Comment>
 				<Type>UDINT</Type>
 			</Var>
 			<Var>
@@ -1603,6 +1610,7 @@ External Setpoint Generation:
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[8].fbEncoderScaling.nRawEncoderULINT</Name>
+				<Comment><![CDATA[ Raw encoder IO for ULINT]]></Comment>
 				<Type>ULINT</Type>
 			</Var>
 			<Var>
@@ -1617,12 +1625,12 @@ External Setpoint Generation:
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[8].fbEncoderScaling.nRawEncoderDINT</Name>
-				<Comment><![CDATA[ Raw encoder IO for INT (EL5072 LVDT)]]></Comment>
+				<Comment><![CDATA[ Raw encoder IO for DINT (EL5072 LVDT)]]></Comment>
 				<Type>DINT</Type>
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[8].fbEncoderScaling.nRawEncoderUDINT</Name>
-				<Comment><![CDATA[ Raw encoder IO for INT (EL7062)]]></Comment>
+				<Comment><![CDATA[ Raw encoder IO for UDINT (EL7062)]]></Comment>
 				<Type>UDINT</Type>
 			</Var>
 			<Var>
@@ -1648,6 +1656,7 @@ External Setpoint Generation:
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[9].fbEncoderScaling.nRawEncoderULINT</Name>
+				<Comment><![CDATA[ Raw encoder IO for ULINT]]></Comment>
 				<Type>ULINT</Type>
 			</Var>
 			<Var>
@@ -1662,12 +1671,12 @@ External Setpoint Generation:
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[9].fbEncoderScaling.nRawEncoderDINT</Name>
-				<Comment><![CDATA[ Raw encoder IO for INT (EL5072 LVDT)]]></Comment>
+				<Comment><![CDATA[ Raw encoder IO for DINT (EL5072 LVDT)]]></Comment>
 				<Type>DINT</Type>
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[9].fbEncoderScaling.nRawEncoderUDINT</Name>
-				<Comment><![CDATA[ Raw encoder IO for INT (EL7062)]]></Comment>
+				<Comment><![CDATA[ Raw encoder IO for UDINT (EL7062)]]></Comment>
 				<Type>UDINT</Type>
 			</Var>
 			<Var>
@@ -1693,6 +1702,7 @@ External Setpoint Generation:
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[10].fbEncoderScaling.nRawEncoderULINT</Name>
+				<Comment><![CDATA[ Raw encoder IO for ULINT]]></Comment>
 				<Type>ULINT</Type>
 			</Var>
 			<Var>
@@ -1707,12 +1717,12 @@ External Setpoint Generation:
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[10].fbEncoderScaling.nRawEncoderDINT</Name>
-				<Comment><![CDATA[ Raw encoder IO for INT (EL5072 LVDT)]]></Comment>
+				<Comment><![CDATA[ Raw encoder IO for DINT (EL5072 LVDT)]]></Comment>
 				<Type>DINT</Type>
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[10].fbEncoderScaling.nRawEncoderUDINT</Name>
-				<Comment><![CDATA[ Raw encoder IO for INT (EL7062)]]></Comment>
+				<Comment><![CDATA[ Raw encoder IO for UDINT (EL7062)]]></Comment>
 				<Type>UDINT</Type>
 			</Var>
 			<Var>
@@ -1738,6 +1748,7 @@ External Setpoint Generation:
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[11].fbEncoderScaling.nRawEncoderULINT</Name>
+				<Comment><![CDATA[ Raw encoder IO for ULINT]]></Comment>
 				<Type>ULINT</Type>
 			</Var>
 			<Var>
@@ -1752,12 +1763,12 @@ External Setpoint Generation:
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[11].fbEncoderScaling.nRawEncoderDINT</Name>
-				<Comment><![CDATA[ Raw encoder IO for INT (EL5072 LVDT)]]></Comment>
+				<Comment><![CDATA[ Raw encoder IO for DINT (EL5072 LVDT)]]></Comment>
 				<Type>DINT</Type>
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[11].fbEncoderScaling.nRawEncoderUDINT</Name>
-				<Comment><![CDATA[ Raw encoder IO for INT (EL7062)]]></Comment>
+				<Comment><![CDATA[ Raw encoder IO for UDINT (EL7062)]]></Comment>
 				<Type>UDINT</Type>
 			</Var>
 			<Var>
@@ -1783,6 +1794,7 @@ External Setpoint Generation:
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[12].fbEncoderScaling.nRawEncoderULINT</Name>
+				<Comment><![CDATA[ Raw encoder IO for ULINT]]></Comment>
 				<Type>ULINT</Type>
 			</Var>
 			<Var>
@@ -1797,12 +1809,12 @@ External Setpoint Generation:
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[12].fbEncoderScaling.nRawEncoderDINT</Name>
-				<Comment><![CDATA[ Raw encoder IO for INT (EL5072 LVDT)]]></Comment>
+				<Comment><![CDATA[ Raw encoder IO for DINT (EL5072 LVDT)]]></Comment>
 				<Type>DINT</Type>
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[12].fbEncoderScaling.nRawEncoderUDINT</Name>
-				<Comment><![CDATA[ Raw encoder IO for INT (EL7062)]]></Comment>
+				<Comment><![CDATA[ Raw encoder IO for UDINT (EL7062)]]></Comment>
 				<Type>UDINT</Type>
 			</Var>
 			<Var>
@@ -1828,6 +1840,7 @@ External Setpoint Generation:
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[13].fbEncoderScaling.nRawEncoderULINT</Name>
+				<Comment><![CDATA[ Raw encoder IO for ULINT]]></Comment>
 				<Type>ULINT</Type>
 			</Var>
 			<Var>
@@ -1842,12 +1855,12 @@ External Setpoint Generation:
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[13].fbEncoderScaling.nRawEncoderDINT</Name>
-				<Comment><![CDATA[ Raw encoder IO for INT (EL5072 LVDT)]]></Comment>
+				<Comment><![CDATA[ Raw encoder IO for DINT (EL5072 LVDT)]]></Comment>
 				<Type>DINT</Type>
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[13].fbEncoderScaling.nRawEncoderUDINT</Name>
-				<Comment><![CDATA[ Raw encoder IO for INT (EL7062)]]></Comment>
+				<Comment><![CDATA[ Raw encoder IO for UDINT (EL7062)]]></Comment>
 				<Type>UDINT</Type>
 			</Var>
 			<Var>
@@ -1873,6 +1886,7 @@ External Setpoint Generation:
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[14].fbEncoderScaling.nRawEncoderULINT</Name>
+				<Comment><![CDATA[ Raw encoder IO for ULINT]]></Comment>
 				<Type>ULINT</Type>
 			</Var>
 			<Var>
@@ -1887,12 +1901,12 @@ External Setpoint Generation:
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[14].fbEncoderScaling.nRawEncoderDINT</Name>
-				<Comment><![CDATA[ Raw encoder IO for INT (EL5072 LVDT)]]></Comment>
+				<Comment><![CDATA[ Raw encoder IO for DINT (EL5072 LVDT)]]></Comment>
 				<Type>DINT</Type>
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[14].fbEncoderScaling.nRawEncoderUDINT</Name>
-				<Comment><![CDATA[ Raw encoder IO for INT (EL7062)]]></Comment>
+				<Comment><![CDATA[ Raw encoder IO for UDINT (EL7062)]]></Comment>
 				<Type>UDINT</Type>
 			</Var>
 			<Var>
@@ -1918,6 +1932,7 @@ External Setpoint Generation:
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[15].fbEncoderScaling.nRawEncoderULINT</Name>
+				<Comment><![CDATA[ Raw encoder IO for ULINT]]></Comment>
 				<Type>ULINT</Type>
 			</Var>
 			<Var>
@@ -1932,12 +1947,12 @@ External Setpoint Generation:
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[15].fbEncoderScaling.nRawEncoderDINT</Name>
-				<Comment><![CDATA[ Raw encoder IO for INT (EL5072 LVDT)]]></Comment>
+				<Comment><![CDATA[ Raw encoder IO for DINT (EL5072 LVDT)]]></Comment>
 				<Type>DINT</Type>
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[15].fbEncoderScaling.nRawEncoderUDINT</Name>
-				<Comment><![CDATA[ Raw encoder IO for INT (EL7062)]]></Comment>
+				<Comment><![CDATA[ Raw encoder IO for UDINT (EL7062)]]></Comment>
 				<Type>UDINT</Type>
 			</Var>
 			<Var>
@@ -1963,6 +1978,7 @@ External Setpoint Generation:
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[16].fbEncoderScaling.nRawEncoderULINT</Name>
+				<Comment><![CDATA[ Raw encoder IO for ULINT]]></Comment>
 				<Type>ULINT</Type>
 			</Var>
 			<Var>
@@ -1977,12 +1993,12 @@ External Setpoint Generation:
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[16].fbEncoderScaling.nRawEncoderDINT</Name>
-				<Comment><![CDATA[ Raw encoder IO for INT (EL5072 LVDT)]]></Comment>
+				<Comment><![CDATA[ Raw encoder IO for DINT (EL5072 LVDT)]]></Comment>
 				<Type>DINT</Type>
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[16].fbEncoderScaling.nRawEncoderUDINT</Name>
-				<Comment><![CDATA[ Raw encoder IO for INT (EL7062)]]></Comment>
+				<Comment><![CDATA[ Raw encoder IO for UDINT (EL7062)]]></Comment>
 				<Type>UDINT</Type>
 			</Var>
 			<Var>
@@ -2008,6 +2024,7 @@ External Setpoint Generation:
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[17].fbEncoderScaling.nRawEncoderULINT</Name>
+				<Comment><![CDATA[ Raw encoder IO for ULINT]]></Comment>
 				<Type>ULINT</Type>
 			</Var>
 			<Var>
@@ -2022,12 +2039,12 @@ External Setpoint Generation:
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[17].fbEncoderScaling.nRawEncoderDINT</Name>
-				<Comment><![CDATA[ Raw encoder IO for INT (EL5072 LVDT)]]></Comment>
+				<Comment><![CDATA[ Raw encoder IO for DINT (EL5072 LVDT)]]></Comment>
 				<Type>DINT</Type>
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[17].fbEncoderScaling.nRawEncoderUDINT</Name>
-				<Comment><![CDATA[ Raw encoder IO for INT (EL7062)]]></Comment>
+				<Comment><![CDATA[ Raw encoder IO for UDINT (EL7062)]]></Comment>
 				<Type>UDINT</Type>
 			</Var>
 			<Var>
@@ -2053,6 +2070,7 @@ External Setpoint Generation:
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[18].fbEncoderScaling.nRawEncoderULINT</Name>
+				<Comment><![CDATA[ Raw encoder IO for ULINT]]></Comment>
 				<Type>ULINT</Type>
 			</Var>
 			<Var>
@@ -2067,12 +2085,12 @@ External Setpoint Generation:
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[18].fbEncoderScaling.nRawEncoderDINT</Name>
-				<Comment><![CDATA[ Raw encoder IO for INT (EL5072 LVDT)]]></Comment>
+				<Comment><![CDATA[ Raw encoder IO for DINT (EL5072 LVDT)]]></Comment>
 				<Type>DINT</Type>
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[18].fbEncoderScaling.nRawEncoderUDINT</Name>
-				<Comment><![CDATA[ Raw encoder IO for INT (EL7062)]]></Comment>
+				<Comment><![CDATA[ Raw encoder IO for UDINT (EL7062)]]></Comment>
 				<Type>UDINT</Type>
 			</Var>
 			<Var>
@@ -2098,6 +2116,7 @@ External Setpoint Generation:
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[19].fbEncoderScaling.nRawEncoderULINT</Name>
+				<Comment><![CDATA[ Raw encoder IO for ULINT]]></Comment>
 				<Type>ULINT</Type>
 			</Var>
 			<Var>
@@ -2112,12 +2131,12 @@ External Setpoint Generation:
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[19].fbEncoderScaling.nRawEncoderDINT</Name>
-				<Comment><![CDATA[ Raw encoder IO for INT (EL5072 LVDT)]]></Comment>
+				<Comment><![CDATA[ Raw encoder IO for DINT (EL5072 LVDT)]]></Comment>
 				<Type>DINT</Type>
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[19].fbEncoderScaling.nRawEncoderUDINT</Name>
-				<Comment><![CDATA[ Raw encoder IO for INT (EL7062)]]></Comment>
+				<Comment><![CDATA[ Raw encoder IO for UDINT (EL7062)]]></Comment>
 				<Type>UDINT</Type>
 			</Var>
 			<Var>
@@ -2143,6 +2162,7 @@ External Setpoint Generation:
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[20].fbEncoderScaling.nRawEncoderULINT</Name>
+				<Comment><![CDATA[ Raw encoder IO for ULINT]]></Comment>
 				<Type>ULINT</Type>
 			</Var>
 			<Var>
@@ -2157,12 +2177,12 @@ External Setpoint Generation:
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[20].fbEncoderScaling.nRawEncoderDINT</Name>
-				<Comment><![CDATA[ Raw encoder IO for INT (EL5072 LVDT)]]></Comment>
+				<Comment><![CDATA[ Raw encoder IO for DINT (EL5072 LVDT)]]></Comment>
 				<Type>DINT</Type>
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[20].fbEncoderScaling.nRawEncoderUDINT</Name>
-				<Comment><![CDATA[ Raw encoder IO for INT (EL7062)]]></Comment>
+				<Comment><![CDATA[ Raw encoder IO for UDINT (EL7062)]]></Comment>
 				<Type>UDINT</Type>
 			</Var>
 			<Var>
@@ -2188,6 +2208,7 @@ External Setpoint Generation:
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[21].fbEncoderScaling.nRawEncoderULINT</Name>
+				<Comment><![CDATA[ Raw encoder IO for ULINT]]></Comment>
 				<Type>ULINT</Type>
 			</Var>
 			<Var>
@@ -2202,12 +2223,12 @@ External Setpoint Generation:
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[21].fbEncoderScaling.nRawEncoderDINT</Name>
-				<Comment><![CDATA[ Raw encoder IO for INT (EL5072 LVDT)]]></Comment>
+				<Comment><![CDATA[ Raw encoder IO for DINT (EL5072 LVDT)]]></Comment>
 				<Type>DINT</Type>
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[21].fbEncoderScaling.nRawEncoderUDINT</Name>
-				<Comment><![CDATA[ Raw encoder IO for INT (EL7062)]]></Comment>
+				<Comment><![CDATA[ Raw encoder IO for UDINT (EL7062)]]></Comment>
 				<Type>UDINT</Type>
 			</Var>
 			<Var>
@@ -2233,6 +2254,7 @@ External Setpoint Generation:
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[22].fbEncoderScaling.nRawEncoderULINT</Name>
+				<Comment><![CDATA[ Raw encoder IO for ULINT]]></Comment>
 				<Type>ULINT</Type>
 			</Var>
 			<Var>
@@ -2247,12 +2269,12 @@ External Setpoint Generation:
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[22].fbEncoderScaling.nRawEncoderDINT</Name>
-				<Comment><![CDATA[ Raw encoder IO for INT (EL5072 LVDT)]]></Comment>
+				<Comment><![CDATA[ Raw encoder IO for DINT (EL5072 LVDT)]]></Comment>
 				<Type>DINT</Type>
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[22].fbEncoderScaling.nRawEncoderUDINT</Name>
-				<Comment><![CDATA[ Raw encoder IO for INT (EL7062)]]></Comment>
+				<Comment><![CDATA[ Raw encoder IO for UDINT (EL7062)]]></Comment>
 				<Type>UDINT</Type>
 			</Var>
 			<Var>
@@ -2278,6 +2300,7 @@ External Setpoint Generation:
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[23].fbEncoderScaling.nRawEncoderULINT</Name>
+				<Comment><![CDATA[ Raw encoder IO for ULINT]]></Comment>
 				<Type>ULINT</Type>
 			</Var>
 			<Var>
@@ -2292,12 +2315,12 @@ External Setpoint Generation:
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[23].fbEncoderScaling.nRawEncoderDINT</Name>
-				<Comment><![CDATA[ Raw encoder IO for INT (EL5072 LVDT)]]></Comment>
+				<Comment><![CDATA[ Raw encoder IO for DINT (EL5072 LVDT)]]></Comment>
 				<Type>DINT</Type>
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[23].fbEncoderScaling.nRawEncoderUDINT</Name>
-				<Comment><![CDATA[ Raw encoder IO for INT (EL7062)]]></Comment>
+				<Comment><![CDATA[ Raw encoder IO for UDINT (EL7062)]]></Comment>
 				<Type>UDINT</Type>
 			</Var>
 			<Var>
@@ -2323,6 +2346,7 @@ External Setpoint Generation:
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[24].fbEncoderScaling.nRawEncoderULINT</Name>
+				<Comment><![CDATA[ Raw encoder IO for ULINT]]></Comment>
 				<Type>ULINT</Type>
 			</Var>
 			<Var>
@@ -2337,12 +2361,12 @@ External Setpoint Generation:
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[24].fbEncoderScaling.nRawEncoderDINT</Name>
-				<Comment><![CDATA[ Raw encoder IO for INT (EL5072 LVDT)]]></Comment>
+				<Comment><![CDATA[ Raw encoder IO for DINT (EL5072 LVDT)]]></Comment>
 				<Type>DINT</Type>
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[24].fbEncoderScaling.nRawEncoderUDINT</Name>
-				<Comment><![CDATA[ Raw encoder IO for INT (EL7062)]]></Comment>
+				<Comment><![CDATA[ Raw encoder IO for UDINT (EL7062)]]></Comment>
 				<Type>UDINT</Type>
 			</Var>
 			<Var>
@@ -2368,6 +2392,7 @@ External Setpoint Generation:
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[25].fbEncoderScaling.nRawEncoderULINT</Name>
+				<Comment><![CDATA[ Raw encoder IO for ULINT]]></Comment>
 				<Type>ULINT</Type>
 			</Var>
 			<Var>
@@ -2382,12 +2407,12 @@ External Setpoint Generation:
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[25].fbEncoderScaling.nRawEncoderDINT</Name>
-				<Comment><![CDATA[ Raw encoder IO for INT (EL5072 LVDT)]]></Comment>
+				<Comment><![CDATA[ Raw encoder IO for DINT (EL5072 LVDT)]]></Comment>
 				<Type>DINT</Type>
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[25].fbEncoderScaling.nRawEncoderUDINT</Name>
-				<Comment><![CDATA[ Raw encoder IO for INT (EL7062)]]></Comment>
+				<Comment><![CDATA[ Raw encoder IO for UDINT (EL7062)]]></Comment>
 				<Type>UDINT</Type>
 			</Var>
 			<Var>
@@ -2413,6 +2438,7 @@ External Setpoint Generation:
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[26].fbEncoderScaling.nRawEncoderULINT</Name>
+				<Comment><![CDATA[ Raw encoder IO for ULINT]]></Comment>
 				<Type>ULINT</Type>
 			</Var>
 			<Var>
@@ -2427,12 +2453,12 @@ External Setpoint Generation:
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[26].fbEncoderScaling.nRawEncoderDINT</Name>
-				<Comment><![CDATA[ Raw encoder IO for INT (EL5072 LVDT)]]></Comment>
+				<Comment><![CDATA[ Raw encoder IO for DINT (EL5072 LVDT)]]></Comment>
 				<Type>DINT</Type>
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[26].fbEncoderScaling.nRawEncoderUDINT</Name>
-				<Comment><![CDATA[ Raw encoder IO for INT (EL7062)]]></Comment>
+				<Comment><![CDATA[ Raw encoder IO for UDINT (EL7062)]]></Comment>
 				<Type>UDINT</Type>
 			</Var>
 			<Var>
@@ -2458,6 +2484,7 @@ External Setpoint Generation:
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[27].fbEncoderScaling.nRawEncoderULINT</Name>
+				<Comment><![CDATA[ Raw encoder IO for ULINT]]></Comment>
 				<Type>ULINT</Type>
 			</Var>
 			<Var>
@@ -2472,12 +2499,12 @@ External Setpoint Generation:
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[27].fbEncoderScaling.nRawEncoderDINT</Name>
-				<Comment><![CDATA[ Raw encoder IO for INT (EL5072 LVDT)]]></Comment>
+				<Comment><![CDATA[ Raw encoder IO for DINT (EL5072 LVDT)]]></Comment>
 				<Type>DINT</Type>
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[27].fbEncoderScaling.nRawEncoderUDINT</Name>
-				<Comment><![CDATA[ Raw encoder IO for INT (EL7062)]]></Comment>
+				<Comment><![CDATA[ Raw encoder IO for UDINT (EL7062)]]></Comment>
 				<Type>UDINT</Type>
 			</Var>
 			<Var>
@@ -2503,6 +2530,7 @@ External Setpoint Generation:
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[28].fbEncoderScaling.nRawEncoderULINT</Name>
+				<Comment><![CDATA[ Raw encoder IO for ULINT]]></Comment>
 				<Type>ULINT</Type>
 			</Var>
 			<Var>
@@ -2517,12 +2545,12 @@ External Setpoint Generation:
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[28].fbEncoderScaling.nRawEncoderDINT</Name>
-				<Comment><![CDATA[ Raw encoder IO for INT (EL5072 LVDT)]]></Comment>
+				<Comment><![CDATA[ Raw encoder IO for DINT (EL5072 LVDT)]]></Comment>
 				<Type>DINT</Type>
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[28].fbEncoderScaling.nRawEncoderUDINT</Name>
-				<Comment><![CDATA[ Raw encoder IO for INT (EL7062)]]></Comment>
+				<Comment><![CDATA[ Raw encoder IO for UDINT (EL7062)]]></Comment>
 				<Type>UDINT</Type>
 			</Var>
 			<Var>
@@ -2548,6 +2576,7 @@ External Setpoint Generation:
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[29].fbEncoderScaling.nRawEncoderULINT</Name>
+				<Comment><![CDATA[ Raw encoder IO for ULINT]]></Comment>
 				<Type>ULINT</Type>
 			</Var>
 			<Var>
@@ -2562,12 +2591,12 @@ External Setpoint Generation:
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[29].fbEncoderScaling.nRawEncoderDINT</Name>
-				<Comment><![CDATA[ Raw encoder IO for INT (EL5072 LVDT)]]></Comment>
+				<Comment><![CDATA[ Raw encoder IO for DINT (EL5072 LVDT)]]></Comment>
 				<Type>DINT</Type>
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[29].fbEncoderScaling.nRawEncoderUDINT</Name>
-				<Comment><![CDATA[ Raw encoder IO for INT (EL7062)]]></Comment>
+				<Comment><![CDATA[ Raw encoder IO for UDINT (EL7062)]]></Comment>
 				<Type>UDINT</Type>
 			</Var>
 			<Var>
@@ -2593,6 +2622,7 @@ External Setpoint Generation:
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[30].fbEncoderScaling.nRawEncoderULINT</Name>
+				<Comment><![CDATA[ Raw encoder IO for ULINT]]></Comment>
 				<Type>ULINT</Type>
 			</Var>
 			<Var>
@@ -2607,12 +2637,12 @@ External Setpoint Generation:
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[30].fbEncoderScaling.nRawEncoderDINT</Name>
-				<Comment><![CDATA[ Raw encoder IO for INT (EL5072 LVDT)]]></Comment>
+				<Comment><![CDATA[ Raw encoder IO for DINT (EL5072 LVDT)]]></Comment>
 				<Type>DINT</Type>
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[30].fbEncoderScaling.nRawEncoderUDINT</Name>
-				<Comment><![CDATA[ Raw encoder IO for INT (EL7062)]]></Comment>
+				<Comment><![CDATA[ Raw encoder IO for UDINT (EL7062)]]></Comment>
 				<Type>UDINT</Type>
 			</Var>
 			<Var>
@@ -2638,6 +2668,7 @@ External Setpoint Generation:
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[31].fbEncoderScaling.nRawEncoderULINT</Name>
+				<Comment><![CDATA[ Raw encoder IO for ULINT]]></Comment>
 				<Type>ULINT</Type>
 			</Var>
 			<Var>
@@ -2652,12 +2683,12 @@ External Setpoint Generation:
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[31].fbEncoderScaling.nRawEncoderDINT</Name>
-				<Comment><![CDATA[ Raw encoder IO for INT (EL5072 LVDT)]]></Comment>
+				<Comment><![CDATA[ Raw encoder IO for DINT (EL5072 LVDT)]]></Comment>
 				<Type>DINT</Type>
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[31].fbEncoderScaling.nRawEncoderUDINT</Name>
-				<Comment><![CDATA[ Raw encoder IO for INT (EL7062)]]></Comment>
+				<Comment><![CDATA[ Raw encoder IO for UDINT (EL7062)]]></Comment>
 				<Type>UDINT</Type>
 			</Var>
 			<Var>
@@ -2683,6 +2714,7 @@ External Setpoint Generation:
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[32].fbEncoderScaling.nRawEncoderULINT</Name>
+				<Comment><![CDATA[ Raw encoder IO for ULINT]]></Comment>
 				<Type>ULINT</Type>
 			</Var>
 			<Var>
@@ -2697,12 +2729,12 @@ External Setpoint Generation:
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[32].fbEncoderScaling.nRawEncoderDINT</Name>
-				<Comment><![CDATA[ Raw encoder IO for INT (EL5072 LVDT)]]></Comment>
+				<Comment><![CDATA[ Raw encoder IO for DINT (EL5072 LVDT)]]></Comment>
 				<Type>DINT</Type>
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[32].fbEncoderScaling.nRawEncoderUDINT</Name>
-				<Comment><![CDATA[ Raw encoder IO for INT (EL7062)]]></Comment>
+				<Comment><![CDATA[ Raw encoder IO for UDINT (EL7062)]]></Comment>
 				<Type>UDINT</Type>
 			</Var>
 			<Var>
@@ -2728,6 +2760,7 @@ External Setpoint Generation:
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[33].fbEncoderScaling.nRawEncoderULINT</Name>
+				<Comment><![CDATA[ Raw encoder IO for ULINT]]></Comment>
 				<Type>ULINT</Type>
 			</Var>
 			<Var>
@@ -2742,12 +2775,12 @@ External Setpoint Generation:
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[33].fbEncoderScaling.nRawEncoderDINT</Name>
-				<Comment><![CDATA[ Raw encoder IO for INT (EL5072 LVDT)]]></Comment>
+				<Comment><![CDATA[ Raw encoder IO for DINT (EL5072 LVDT)]]></Comment>
 				<Type>DINT</Type>
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[33].fbEncoderScaling.nRawEncoderUDINT</Name>
-				<Comment><![CDATA[ Raw encoder IO for INT (EL7062)]]></Comment>
+				<Comment><![CDATA[ Raw encoder IO for UDINT (EL7062)]]></Comment>
 				<Type>UDINT</Type>
 			</Var>
 			<Var>
@@ -2773,6 +2806,7 @@ External Setpoint Generation:
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[34].fbEncoderScaling.nRawEncoderULINT</Name>
+				<Comment><![CDATA[ Raw encoder IO for ULINT]]></Comment>
 				<Type>ULINT</Type>
 			</Var>
 			<Var>
@@ -2787,12 +2821,12 @@ External Setpoint Generation:
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[34].fbEncoderScaling.nRawEncoderDINT</Name>
-				<Comment><![CDATA[ Raw encoder IO for INT (EL5072 LVDT)]]></Comment>
+				<Comment><![CDATA[ Raw encoder IO for DINT (EL5072 LVDT)]]></Comment>
 				<Type>DINT</Type>
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[34].fbEncoderScaling.nRawEncoderUDINT</Name>
-				<Comment><![CDATA[ Raw encoder IO for INT (EL7062)]]></Comment>
+				<Comment><![CDATA[ Raw encoder IO for UDINT (EL7062)]]></Comment>
 				<Type>UDINT</Type>
 			</Var>
 			<Var>
@@ -2818,6 +2852,7 @@ External Setpoint Generation:
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[35].fbEncoderScaling.nRawEncoderULINT</Name>
+				<Comment><![CDATA[ Raw encoder IO for ULINT]]></Comment>
 				<Type>ULINT</Type>
 			</Var>
 			<Var>
@@ -2832,12 +2867,12 @@ External Setpoint Generation:
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[35].fbEncoderScaling.nRawEncoderDINT</Name>
-				<Comment><![CDATA[ Raw encoder IO for INT (EL5072 LVDT)]]></Comment>
+				<Comment><![CDATA[ Raw encoder IO for DINT (EL5072 LVDT)]]></Comment>
 				<Type>DINT</Type>
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[35].fbEncoderScaling.nRawEncoderUDINT</Name>
-				<Comment><![CDATA[ Raw encoder IO for INT (EL7062)]]></Comment>
+				<Comment><![CDATA[ Raw encoder IO for UDINT (EL7062)]]></Comment>
 				<Type>UDINT</Type>
 			</Var>
 			<Var>
@@ -2863,6 +2898,7 @@ External Setpoint Generation:
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[36].fbEncoderScaling.nRawEncoderULINT</Name>
+				<Comment><![CDATA[ Raw encoder IO for ULINT]]></Comment>
 				<Type>ULINT</Type>
 			</Var>
 			<Var>
@@ -2877,12 +2913,12 @@ External Setpoint Generation:
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[36].fbEncoderScaling.nRawEncoderDINT</Name>
-				<Comment><![CDATA[ Raw encoder IO for INT (EL5072 LVDT)]]></Comment>
+				<Comment><![CDATA[ Raw encoder IO for DINT (EL5072 LVDT)]]></Comment>
 				<Type>DINT</Type>
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[36].fbEncoderScaling.nRawEncoderUDINT</Name>
-				<Comment><![CDATA[ Raw encoder IO for INT (EL7062)]]></Comment>
+				<Comment><![CDATA[ Raw encoder IO for UDINT (EL7062)]]></Comment>
 				<Type>UDINT</Type>
 			</Var>
 			<Var>
@@ -2908,6 +2944,7 @@ External Setpoint Generation:
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[37].fbEncoderScaling.nRawEncoderULINT</Name>
+				<Comment><![CDATA[ Raw encoder IO for ULINT]]></Comment>
 				<Type>ULINT</Type>
 			</Var>
 			<Var>
@@ -2922,12 +2959,12 @@ External Setpoint Generation:
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[37].fbEncoderScaling.nRawEncoderDINT</Name>
-				<Comment><![CDATA[ Raw encoder IO for INT (EL5072 LVDT)]]></Comment>
+				<Comment><![CDATA[ Raw encoder IO for DINT (EL5072 LVDT)]]></Comment>
 				<Type>DINT</Type>
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[37].fbEncoderScaling.nRawEncoderUDINT</Name>
-				<Comment><![CDATA[ Raw encoder IO for INT (EL7062)]]></Comment>
+				<Comment><![CDATA[ Raw encoder IO for UDINT (EL7062)]]></Comment>
 				<Type>UDINT</Type>
 			</Var>
 			<Var>
@@ -2953,6 +2990,7 @@ External Setpoint Generation:
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[38].fbEncoderScaling.nRawEncoderULINT</Name>
+				<Comment><![CDATA[ Raw encoder IO for ULINT]]></Comment>
 				<Type>ULINT</Type>
 			</Var>
 			<Var>
@@ -2967,12 +3005,12 @@ External Setpoint Generation:
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[38].fbEncoderScaling.nRawEncoderDINT</Name>
-				<Comment><![CDATA[ Raw encoder IO for INT (EL5072 LVDT)]]></Comment>
+				<Comment><![CDATA[ Raw encoder IO for DINT (EL5072 LVDT)]]></Comment>
 				<Type>DINT</Type>
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[38].fbEncoderScaling.nRawEncoderUDINT</Name>
-				<Comment><![CDATA[ Raw encoder IO for INT (EL7062)]]></Comment>
+				<Comment><![CDATA[ Raw encoder IO for UDINT (EL7062)]]></Comment>
 				<Type>UDINT</Type>
 			</Var>
 			<Var>
@@ -2998,6 +3036,7 @@ External Setpoint Generation:
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[39].fbEncoderScaling.nRawEncoderULINT</Name>
+				<Comment><![CDATA[ Raw encoder IO for ULINT]]></Comment>
 				<Type>ULINT</Type>
 			</Var>
 			<Var>
@@ -3012,12 +3051,12 @@ External Setpoint Generation:
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[39].fbEncoderScaling.nRawEncoderDINT</Name>
-				<Comment><![CDATA[ Raw encoder IO for INT (EL5072 LVDT)]]></Comment>
+				<Comment><![CDATA[ Raw encoder IO for DINT (EL5072 LVDT)]]></Comment>
 				<Type>DINT</Type>
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[39].fbEncoderScaling.nRawEncoderUDINT</Name>
-				<Comment><![CDATA[ Raw encoder IO for INT (EL7062)]]></Comment>
+				<Comment><![CDATA[ Raw encoder IO for UDINT (EL7062)]]></Comment>
 				<Type>UDINT</Type>
 			</Var>
 			<Var>
@@ -3043,6 +3082,7 @@ External Setpoint Generation:
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[40].fbEncoderScaling.nRawEncoderULINT</Name>
+				<Comment><![CDATA[ Raw encoder IO for ULINT]]></Comment>
 				<Type>ULINT</Type>
 			</Var>
 			<Var>
@@ -3057,12 +3097,12 @@ External Setpoint Generation:
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[40].fbEncoderScaling.nRawEncoderDINT</Name>
-				<Comment><![CDATA[ Raw encoder IO for INT (EL5072 LVDT)]]></Comment>
+				<Comment><![CDATA[ Raw encoder IO for DINT (EL5072 LVDT)]]></Comment>
 				<Type>DINT</Type>
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[40].fbEncoderScaling.nRawEncoderUDINT</Name>
-				<Comment><![CDATA[ Raw encoder IO for INT (EL7062)]]></Comment>
+				<Comment><![CDATA[ Raw encoder IO for UDINT (EL7062)]]></Comment>
 				<Type>UDINT</Type>
 			</Var>
 			<Var>
@@ -3088,6 +3128,7 @@ External Setpoint Generation:
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[41].fbEncoderScaling.nRawEncoderULINT</Name>
+				<Comment><![CDATA[ Raw encoder IO for ULINT]]></Comment>
 				<Type>ULINT</Type>
 			</Var>
 			<Var>
@@ -3102,12 +3143,12 @@ External Setpoint Generation:
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[41].fbEncoderScaling.nRawEncoderDINT</Name>
-				<Comment><![CDATA[ Raw encoder IO for INT (EL5072 LVDT)]]></Comment>
+				<Comment><![CDATA[ Raw encoder IO for DINT (EL5072 LVDT)]]></Comment>
 				<Type>DINT</Type>
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[41].fbEncoderScaling.nRawEncoderUDINT</Name>
-				<Comment><![CDATA[ Raw encoder IO for INT (EL7062)]]></Comment>
+				<Comment><![CDATA[ Raw encoder IO for UDINT (EL7062)]]></Comment>
 				<Type>UDINT</Type>
 			</Var>
 			<Var>
@@ -3133,6 +3174,7 @@ External Setpoint Generation:
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[42].fbEncoderScaling.nRawEncoderULINT</Name>
+				<Comment><![CDATA[ Raw encoder IO for ULINT]]></Comment>
 				<Type>ULINT</Type>
 			</Var>
 			<Var>
@@ -3147,12 +3189,12 @@ External Setpoint Generation:
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[42].fbEncoderScaling.nRawEncoderDINT</Name>
-				<Comment><![CDATA[ Raw encoder IO for INT (EL5072 LVDT)]]></Comment>
+				<Comment><![CDATA[ Raw encoder IO for DINT (EL5072 LVDT)]]></Comment>
 				<Type>DINT</Type>
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[42].fbEncoderScaling.nRawEncoderUDINT</Name>
-				<Comment><![CDATA[ Raw encoder IO for INT (EL7062)]]></Comment>
+				<Comment><![CDATA[ Raw encoder IO for UDINT (EL7062)]]></Comment>
 				<Type>UDINT</Type>
 			</Var>
 			<Var>
@@ -3178,6 +3220,7 @@ External Setpoint Generation:
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[43].fbEncoderScaling.nRawEncoderULINT</Name>
+				<Comment><![CDATA[ Raw encoder IO for ULINT]]></Comment>
 				<Type>ULINT</Type>
 			</Var>
 			<Var>
@@ -3192,12 +3235,12 @@ External Setpoint Generation:
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[43].fbEncoderScaling.nRawEncoderDINT</Name>
-				<Comment><![CDATA[ Raw encoder IO for INT (EL5072 LVDT)]]></Comment>
+				<Comment><![CDATA[ Raw encoder IO for DINT (EL5072 LVDT)]]></Comment>
 				<Type>DINT</Type>
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[43].fbEncoderScaling.nRawEncoderUDINT</Name>
-				<Comment><![CDATA[ Raw encoder IO for INT (EL7062)]]></Comment>
+				<Comment><![CDATA[ Raw encoder IO for UDINT (EL7062)]]></Comment>
 				<Type>UDINT</Type>
 			</Var>
 			<Var>
@@ -3223,6 +3266,7 @@ External Setpoint Generation:
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[44].fbEncoderScaling.nRawEncoderULINT</Name>
+				<Comment><![CDATA[ Raw encoder IO for ULINT]]></Comment>
 				<Type>ULINT</Type>
 			</Var>
 			<Var>
@@ -3237,12 +3281,12 @@ External Setpoint Generation:
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[44].fbEncoderScaling.nRawEncoderDINT</Name>
-				<Comment><![CDATA[ Raw encoder IO for INT (EL5072 LVDT)]]></Comment>
+				<Comment><![CDATA[ Raw encoder IO for DINT (EL5072 LVDT)]]></Comment>
 				<Type>DINT</Type>
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[44].fbEncoderScaling.nRawEncoderUDINT</Name>
-				<Comment><![CDATA[ Raw encoder IO for INT (EL7062)]]></Comment>
+				<Comment><![CDATA[ Raw encoder IO for UDINT (EL7062)]]></Comment>
 				<Type>UDINT</Type>
 			</Var>
 			<Var>
@@ -3268,6 +3312,7 @@ External Setpoint Generation:
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[45].fbEncoderScaling.nRawEncoderULINT</Name>
+				<Comment><![CDATA[ Raw encoder IO for ULINT]]></Comment>
 				<Type>ULINT</Type>
 			</Var>
 			<Var>
@@ -3282,12 +3327,12 @@ External Setpoint Generation:
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[45].fbEncoderScaling.nRawEncoderDINT</Name>
-				<Comment><![CDATA[ Raw encoder IO for INT (EL5072 LVDT)]]></Comment>
+				<Comment><![CDATA[ Raw encoder IO for DINT (EL5072 LVDT)]]></Comment>
 				<Type>DINT</Type>
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[45].fbEncoderScaling.nRawEncoderUDINT</Name>
-				<Comment><![CDATA[ Raw encoder IO for INT (EL7062)]]></Comment>
+				<Comment><![CDATA[ Raw encoder IO for UDINT (EL7062)]]></Comment>
 				<Type>UDINT</Type>
 			</Var>
 			<Var>
@@ -3313,6 +3358,7 @@ External Setpoint Generation:
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[46].fbEncoderScaling.nRawEncoderULINT</Name>
+				<Comment><![CDATA[ Raw encoder IO for ULINT]]></Comment>
 				<Type>ULINT</Type>
 			</Var>
 			<Var>
@@ -3327,12 +3373,12 @@ External Setpoint Generation:
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[46].fbEncoderScaling.nRawEncoderDINT</Name>
-				<Comment><![CDATA[ Raw encoder IO for INT (EL5072 LVDT)]]></Comment>
+				<Comment><![CDATA[ Raw encoder IO for DINT (EL5072 LVDT)]]></Comment>
 				<Type>DINT</Type>
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[46].fbEncoderScaling.nRawEncoderUDINT</Name>
-				<Comment><![CDATA[ Raw encoder IO for INT (EL7062)]]></Comment>
+				<Comment><![CDATA[ Raw encoder IO for UDINT (EL7062)]]></Comment>
 				<Type>UDINT</Type>
 			</Var>
 			<Var>
@@ -3358,6 +3404,7 @@ External Setpoint Generation:
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[47].fbEncoderScaling.nRawEncoderULINT</Name>
+				<Comment><![CDATA[ Raw encoder IO for ULINT]]></Comment>
 				<Type>ULINT</Type>
 			</Var>
 			<Var>
@@ -3372,12 +3419,12 @@ External Setpoint Generation:
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[47].fbEncoderScaling.nRawEncoderDINT</Name>
-				<Comment><![CDATA[ Raw encoder IO for INT (EL5072 LVDT)]]></Comment>
+				<Comment><![CDATA[ Raw encoder IO for DINT (EL5072 LVDT)]]></Comment>
 				<Type>DINT</Type>
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[47].fbEncoderScaling.nRawEncoderUDINT</Name>
-				<Comment><![CDATA[ Raw encoder IO for INT (EL7062)]]></Comment>
+				<Comment><![CDATA[ Raw encoder IO for UDINT (EL7062)]]></Comment>
 				<Type>UDINT</Type>
 			</Var>
 			<Var>
@@ -3403,6 +3450,7 @@ External Setpoint Generation:
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[48].fbEncoderScaling.nRawEncoderULINT</Name>
+				<Comment><![CDATA[ Raw encoder IO for ULINT]]></Comment>
 				<Type>ULINT</Type>
 			</Var>
 			<Var>
@@ -3417,12 +3465,12 @@ External Setpoint Generation:
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[48].fbEncoderScaling.nRawEncoderDINT</Name>
-				<Comment><![CDATA[ Raw encoder IO for INT (EL5072 LVDT)]]></Comment>
+				<Comment><![CDATA[ Raw encoder IO for DINT (EL5072 LVDT)]]></Comment>
 				<Type>DINT</Type>
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[48].fbEncoderScaling.nRawEncoderUDINT</Name>
-				<Comment><![CDATA[ Raw encoder IO for INT (EL7062)]]></Comment>
+				<Comment><![CDATA[ Raw encoder IO for UDINT (EL7062)]]></Comment>
 				<Type>UDINT</Type>
 			</Var>
 			<Var>
@@ -3448,6 +3496,7 @@ External Setpoint Generation:
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[49].fbEncoderScaling.nRawEncoderULINT</Name>
+				<Comment><![CDATA[ Raw encoder IO for ULINT]]></Comment>
 				<Type>ULINT</Type>
 			</Var>
 			<Var>
@@ -3462,12 +3511,12 @@ External Setpoint Generation:
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[49].fbEncoderScaling.nRawEncoderDINT</Name>
-				<Comment><![CDATA[ Raw encoder IO for INT (EL5072 LVDT)]]></Comment>
+				<Comment><![CDATA[ Raw encoder IO for DINT (EL5072 LVDT)]]></Comment>
 				<Type>DINT</Type>
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[49].fbEncoderScaling.nRawEncoderUDINT</Name>
-				<Comment><![CDATA[ Raw encoder IO for INT (EL7062)]]></Comment>
+				<Comment><![CDATA[ Raw encoder IO for UDINT (EL7062)]]></Comment>
 				<Type>UDINT</Type>
 			</Var>
 			<Var>
@@ -3493,6 +3542,7 @@ External Setpoint Generation:
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[50].fbEncoderScaling.nRawEncoderULINT</Name>
+				<Comment><![CDATA[ Raw encoder IO for ULINT]]></Comment>
 				<Type>ULINT</Type>
 			</Var>
 			<Var>
@@ -3507,12 +3557,12 @@ External Setpoint Generation:
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[50].fbEncoderScaling.nRawEncoderDINT</Name>
-				<Comment><![CDATA[ Raw encoder IO for INT (EL5072 LVDT)]]></Comment>
+				<Comment><![CDATA[ Raw encoder IO for DINT (EL5072 LVDT)]]></Comment>
 				<Type>DINT</Type>
 			</Var>
 			<Var>
 				<Name>Main.fbMotionArr[50].fbEncoderScaling.nRawEncoderUDINT</Name>
-				<Comment><![CDATA[ Raw encoder IO for INT (EL7062)]]></Comment>
+				<Comment><![CDATA[ Raw encoder IO for UDINT (EL7062)]]></Comment>
 				<Type>UDINT</Type>
 			</Var>
 			<Var>

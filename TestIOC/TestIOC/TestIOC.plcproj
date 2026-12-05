@@ -71,10 +71,6 @@
       <DefaultResolution>LCLS Vacuum, * (SLAC - LCLS)</DefaultResolution>
       <Namespace>LCLS_Vacuum</Namespace>
     </PlaceholderReference>
-    <PlaceholderReference Include="lcls-twincat-common-components">
-      <DefaultResolution>lcls-twincat-common-components, * (SLAC)</DefaultResolution>
-      <Namespace>lcls_twincat_common_components</Namespace>
-    </PlaceholderReference>
     <PlaceholderReference Include="lcls-twincat-math">
       <DefaultResolution>lcls-twincat-math, * (SLAC - LCLS)</DefaultResolution>
       <Namespace>lcls_twincat_math</Namespace>
@@ -90,6 +86,10 @@
     <PlaceholderReference Include="lcls-twincat-physics">
       <DefaultResolution>lcls-twincat-physics, * (SLAC)</DefaultResolution>
       <Namespace>lcls_twincat_physics</Namespace>
+    </PlaceholderReference>
+    <PlaceholderReference Include="LCLS_Tc_CC">
+      <DefaultResolution>LCLS_Tc_CC, * (SLAC)</DefaultResolution>
+      <Namespace>LCLS_Tc_CC</Namespace>
     </PlaceholderReference>
     <PlaceholderReference Include="LCLS_Tc_DevAbs">
       <DefaultResolution>LCLS_Tc_DevAbs, * (SLAC - LCLS)</DefaultResolution>
