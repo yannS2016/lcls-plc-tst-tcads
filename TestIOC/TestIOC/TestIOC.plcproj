@@ -131,6 +131,11 @@
       <SubType>Content</SubType>
     </None>
   </ItemGroup>
+  <ItemGroup>
+    <PlaceholderResolution Include="LCLS_Tc_DevAbs">
+      <Resolution>LCLS_Tc_DevAbs, 0.0.1 (SLAC - LCLS)</Resolution>
+    </PlaceholderResolution>
+  </ItemGroup>
   <ProjectExtensions>
     <PlcProjectOptions>
       <XmlArchive>
