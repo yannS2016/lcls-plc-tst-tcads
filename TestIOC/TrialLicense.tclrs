@@ -1,0 +1,44 @@
+<?xml version="1.0"?>
+<TcLicenseInfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.beckhoff.com/schemas/2011/11/TcLicenseInfo">
+	<LicenseInfo>
+		<SystemId>{2CCF1358-1E31-C06B-E6CB-5ADCC803CD8E}</SystemId>
+		<IssueTime>2026-09-28T02:37:00</IssueTime>
+		<ExpireTime>2026-10-06T00:00:00</ExpireTime>
+		<LicenseKey>7f7355e42824c751845b991d7d1ba3084d4e31a7e5db04dffc6448137c7fc70517fc5b09ee3bd6ac3507247f5a21be12742bbf52e14a73f9c6dc681bd95f10c0a9c5526e1a3360be6a8137e8809d1e77746496852a9407e3efb6541a163753f307c287d306da817831bfcebd70bf3c01903ee2e28ed9b04453d70fc81ad4945790f010ae6de02623b59c6e444859dac39fc8717d3b28307171f208a71e5cfc96d47284afd2ab09b63d2232470016446fc6da914a3293b754fec3513c1e66fe62d22856e0ab31b61ddfc437bbd8f8a068be14345807c5d11dcdfa06fc310ac6fa9b0f7b345833b7373a7de04e67afd890726897f53680c63422353db8a637ddba</LicenseKey>
+		<License>
+			<LicenseId>{4C256767-E6E6-4AF5-BD68-9F7ABAD0C200}</LicenseId>
+			<Name>TC3 ADS</Name>
+			<OrderNo>TC1000</OrderNo>
+		</License>
+		<License>
+			<LicenseId>{3FF18E97-7754-401B-93FB-70544DE28A13}</LicenseId>
+			<Name>TC3 IO</Name>
+			<OrderNo>TC1100</OrderNo>
+		</License>
+		<License>
+			<LicenseId>{66689887-CCBD-452C-AC9A-039D997C6E66}</LicenseId>
+			<Name>TC3 PLC</Name>
+			<OrderNo>TC1200</OrderNo>
+		</License>
+		<License>
+			<LicenseId>{A19036CF-A53B-4E3A-99FF-023EF5C4798B}</LicenseId>
+			<Name>TC3 NC PTP Axis</Name>
+			<Instances>0</Instances>
+		</License>
+		<License>
+			<LicenseId>{520DE751-9DB6-47CB-8240-BD5C466E7E64}</LicenseId>
+			<Name>TC3 NC PTP</Name>
+			<OrderNo>TF5000</OrderNo>
+		</License>
+		<License>
+			<LicenseId>{3EBB9639-5FF3-42B6-8847-35C70DC013C8}</LicenseId>
+			<Name>TC3 TCP/IP</Name>
+			<OrderNo>TF6310</OrderNo>
+		</License>
+		<License>
+			<LicenseId>{57BD9670-089D-434A-85CF-90A857EE0EFF}</LicenseId>
+			<Name>TC3 NC PTP Axes Pack unlimited</Name>
+			<OrderNo>TF5020</OrderNo>
+		</License>
+	</LicenseInfo>
+</TcLicenseInfo>
