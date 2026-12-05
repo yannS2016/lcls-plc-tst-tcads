@@ -46,6 +46,10 @@
       <SubType>Code</SubType>
       <LinkAlways>true</LinkAlways>
     </Compile>
+    <Compile Include="GVLs\GVL_Axes.TcGVL">
+      <SubType>Code</SubType>
+      <LinkAlways>true</LinkAlways>
+    </Compile>
     <Compile Include="PlcTask.TcTTO">
       <SubType>Code</SubType>
     </Compile>
@@ -66,22 +70,6 @@
     <PlaceholderReference Include="LCLS General">
       <DefaultResolution>LCLS General, * (SLAC)</DefaultResolution>
       <Namespace>LCLS_General</Namespace>
-    </PlaceholderReference>
-    <PlaceholderReference Include="LCLS Vacuum">
-      <DefaultResolution>LCLS Vacuum, * (SLAC - LCLS)</DefaultResolution>
-      <Namespace>LCLS_Vacuum</Namespace>
-    </PlaceholderReference>
-    <PlaceholderReference Include="lcls-twincat-math">
-      <DefaultResolution>lcls-twincat-math, * (SLAC - LCLS)</DefaultResolution>
-      <Namespace>lcls_twincat_math</Namespace>
-    </PlaceholderReference>
-    <PlaceholderReference Include="lcls-twincat-motion">
-      <DefaultResolution>lcls-twincat-motion, * (SLAC)</DefaultResolution>
-      <Namespace>lcls_twincat_motion</Namespace>
-    </PlaceholderReference>
-    <PlaceholderReference Include="lcls-twincat-optics">
-      <DefaultResolution>lcls-twincat-optics, * (SLAC)</DefaultResolution>
-      <Namespace>lcls_twincat_optics</Namespace>
     </PlaceholderReference>
     <PlaceholderReference Include="lcls-twincat-physics">
       <DefaultResolution>lcls-twincat-physics, * (SLAC)</DefaultResolution>

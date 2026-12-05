@@ -7,163 +7,337 @@ VAR CONSTANT
     nMotAbsAxes : UINT := 50;
 END_VAR
 VAR
-    {attribute 'pytmc' := 'pv: @(PREFIX)M1'}
-    {attribute 'TcNcAxis' := '.Axis := Axis 1'}
-    M1: ST_MotionStage;
-    {attribute 'pytmc' := 'pv: @(PREFIX)M2'}
-    {attribute 'TcNcAxis' := '.Axis := Axis 2'}
-    M2: ST_MotionStage;
-
-    fbMotion01: FB_MotionStageSim;
-    fbMotion02: FB_MotionStageSim;
-
-    fbPersistentDataStorage: LCLS_Tc_DevAbs.FB_PersistentDataStorage;
-    {attribute 'TcNcAxis' := '
-        [1]  := Axis 3;
-        [2]  := Axis 4;
-        [3]  := Axis 5;
-        [4]  := Axis 6;
-        [5]  := Axis 7;
-        [6]  := Axis 8;
-        [7]  := Axis 9;
-        [8]  := Axis 10;
-        [9]  := Axis 11;
-        [10] := Axis 12;
-        [11] := Axis 13;
-        [12] := Axis 14;
-        [13] := Axis 15;
-        [14] := Axis 16;
-        [15] := Axis 17;
-        [16] := Axis 18;
-        [17] := Axis 19;
-        [18] := Axis 20;
-        [19] := Axis 21;
-        [20] := Axis 22;
-        [21] := Axis 23;
-        [22] := Axis 24;
-        [23] := Axis 25;
-        [24] := Axis 26;
-        [25] := Axis 27;
-        [26] := Axis 28;
-        [27] := Axis 29;
-        [28] := Axis 30;
-        [29] := Axis 31;
-        [30] := Axis 32;
-        [31] := Axis 33;
-        [32] := Axis 34;
-        [33] := Axis 35;
-        [34] := Axis 36;
-        [35] := Axis 37;
-        [36] := Axis 38;
-        [37] := Axis 39;
-        [38] := Axis 40;
-        [39] := Axis 41;
-        [40] := Axis 42;
-        [41] := Axis 43;
-        [42] := Axis 44;
-        [43] := Axis 45;
-        [44] := Axis 46;
-        [45] := Axis 47;
-        [46] := Axis 48;
-        [47] := Axis 49;
-        [48] := Axis 50;
-        [49] := Axis 51;
-        [50] := Axis 52
+    // Motor-record axes (EPICS motor record through axis-link), NC axes 1 and 2
+    {attribute 'pytmc' := '
+		pv: @(PREFIX)M1
+		io: io
+		axis-link: GVL_Axes.Axes[1]
     '}
-    aAxisRef : ARRAY[1..nMotAbsAxes] OF AXIS_REF;
+    fbMotorM1 : FB_MotionStageNC(
+        AxisRef := GVL_Axes.Axes[1],
+        iPersistentDataStorage := GVL.fbPDS,
+        sName := 'M1'
+    );
+    {attribute 'pytmc' := '
+		pv: @(PREFIX)M2
+		io: io
+		axis-link: GVL_Axes.Axes[2]
+    '}
+    fbMotorM2 : FB_MotionStageNC(
+        AxisRef := GVL_Axes.Axes[2],
+        iPersistentDataStorage := GVL.fbPDS,
+        sName := 'M2'
+    );
+
+    // ADS load fixture: stage PVs without motor records, NC axes 3..52
     {attribute 'pytmc' := 'pv: @(PREFIX)MOTABS'}
-    fbMotionArr: ARRAY[1..nMotAbsAxes] OF FB_MotionStageNC[
-        (AxisRef := aAxisRef[1],  iPersistentDataStorage := fbPersistentDataStorage, sName := 'Axis_03'),
-        (AxisRef := aAxisRef[2],  iPersistentDataStorage := fbPersistentDataStorage, sName := 'Axis_02'),
-        (AxisRef := aAxisRef[3],  iPersistentDataStorage := fbPersistentDataStorage, sName := 'Axis_03'),
-        (AxisRef := aAxisRef[4],  iPersistentDataStorage := fbPersistentDataStorage, sName := 'Axis_04'),
-        (AxisRef := aAxisRef[5],  iPersistentDataStorage := fbPersistentDataStorage, sName := 'Axis_05'),
-        (AxisRef := aAxisRef[6],  iPersistentDataStorage := fbPersistentDataStorage, sName := 'Axis_06'),
-        (AxisRef := aAxisRef[7],  iPersistentDataStorage := fbPersistentDataStorage, sName := 'Axis_07'),
-        (AxisRef := aAxisRef[8],  iPersistentDataStorage := fbPersistentDataStorage, sName := 'Axis_08'),
-        (AxisRef := aAxisRef[9],  iPersistentDataStorage := fbPersistentDataStorage, sName := 'Axis_09'),
-        (AxisRef := aAxisRef[10], iPersistentDataStorage := fbPersistentDataStorage, sName := 'Axis_10'),
-        (AxisRef := aAxisRef[11], iPersistentDataStorage := fbPersistentDataStorage, sName := 'Axis_11'),
-        (AxisRef := aAxisRef[12], iPersistentDataStorage := fbPersistentDataStorage, sName := 'Axis_12'),
-        (AxisRef := aAxisRef[13], iPersistentDataStorage := fbPersistentDataStorage, sName := 'Axis_13'),
-        (AxisRef := aAxisRef[14], iPersistentDataStorage := fbPersistentDataStorage, sName := 'Axis_14'),
-        (AxisRef := aAxisRef[15], iPersistentDataStorage := fbPersistentDataStorage, sName := 'Axis_15'),
-        (AxisRef := aAxisRef[16], iPersistentDataStorage := fbPersistentDataStorage, sName := 'Axis_16'),
-        (AxisRef := aAxisRef[17], iPersistentDataStorage := fbPersistentDataStorage, sName := 'Axis_17'),
-        (AxisRef := aAxisRef[18], iPersistentDataStorage := fbPersistentDataStorage, sName := 'Axis_18'),
-        (AxisRef := aAxisRef[19], iPersistentDataStorage := fbPersistentDataStorage, sName := 'Axis_19'),
-        (AxisRef := aAxisRef[20], iPersistentDataStorage := fbPersistentDataStorage, sName := 'Axis_20'),
-        (AxisRef := aAxisRef[21], iPersistentDataStorage := fbPersistentDataStorage, sName := 'Axis_21'),
-        (AxisRef := aAxisRef[22], iPersistentDataStorage := fbPersistentDataStorage, sName := 'Axis_22'),
-        (AxisRef := aAxisRef[23], iPersistentDataStorage := fbPersistentDataStorage, sName := 'Axis_23'),
-        (AxisRef := aAxisRef[24], iPersistentDataStorage := fbPersistentDataStorage, sName := 'Axis_24'),
-        (AxisRef := aAxisRef[25], iPersistentDataStorage := fbPersistentDataStorage, sName := 'Axis_25'),
-        (AxisRef := aAxisRef[26], iPersistentDataStorage := fbPersistentDataStorage, sName := 'Axis_26'),
-        (AxisRef := aAxisRef[27], iPersistentDataStorage := fbPersistentDataStorage, sName := 'Axis_27'),
-        (AxisRef := aAxisRef[28], iPersistentDataStorage := fbPersistentDataStorage, sName := 'Axis_28'),
-        (AxisRef := aAxisRef[29], iPersistentDataStorage := fbPersistentDataStorage, sName := 'Axis_29'),
-        (AxisRef := aAxisRef[30], iPersistentDataStorage := fbPersistentDataStorage, sName := 'Axis_30'),
-        (AxisRef := aAxisRef[31], iPersistentDataStorage := fbPersistentDataStorage, sName := 'Axis_31'),
-        (AxisRef := aAxisRef[32], iPersistentDataStorage := fbPersistentDataStorage, sName := 'Axis_32'),
-        (AxisRef := aAxisRef[33], iPersistentDataStorage := fbPersistentDataStorage, sName := 'Axis_33'),
-        (AxisRef := aAxisRef[34], iPersistentDataStorage := fbPersistentDataStorage, sName := 'Axis_34'),
-        (AxisRef := aAxisRef[35], iPersistentDataStorage := fbPersistentDataStorage, sName := 'Axis_35'),
-        (AxisRef := aAxisRef[36], iPersistentDataStorage := fbPersistentDataStorage, sName := 'Axis_36'),
-        (AxisRef := aAxisRef[37], iPersistentDataStorage := fbPersistentDataStorage, sName := 'Axis_37'),
-        (AxisRef := aAxisRef[38], iPersistentDataStorage := fbPersistentDataStorage, sName := 'Axis_38'),
-        (AxisRef := aAxisRef[39], iPersistentDataStorage := fbPersistentDataStorage, sName := 'Axis_39'),
-        (AxisRef := aAxisRef[40], iPersistentDataStorage := fbPersistentDataStorage, sName := 'Axis_40'),
-        (AxisRef := aAxisRef[41], iPersistentDataStorage := fbPersistentDataStorage, sName := 'Axis_41'),
-        (AxisRef := aAxisRef[42], iPersistentDataStorage := fbPersistentDataStorage, sName := 'Axis_42'),
-        (AxisRef := aAxisRef[43], iPersistentDataStorage := fbPersistentDataStorage, sName := 'Axis_43'),
-        (AxisRef := aAxisRef[44], iPersistentDataStorage := fbPersistentDataStorage, sName := 'Axis_44'),
-        (AxisRef := aAxisRef[45], iPersistentDataStorage := fbPersistentDataStorage, sName := 'Axis_45'),
-        (AxisRef := aAxisRef[46], iPersistentDataStorage := fbPersistentDataStorage, sName := 'Axis_46'),
-        (AxisRef := aAxisRef[47], iPersistentDataStorage := fbPersistentDataStorage, sName := 'Axis_47'),
-        (AxisRef := aAxisRef[48], iPersistentDataStorage := fbPersistentDataStorage, sName := 'Axis_48'),
-        (AxisRef := aAxisRef[49], iPersistentDataStorage := fbPersistentDataStorage, sName := 'Axis_49'),
-        (AxisRef := aAxisRef[50], iPersistentDataStorage := fbPersistentDataStorage, sName := 'Axis_50')
+    afbMotorAbs : ARRAY[1..nMotAbsAxes] OF FB_MotionStageNC[
+        (
+            AxisRef := GVL_Axes.Axes[3],
+            iPersistentDataStorage := GVL.fbPDS,
+            sName := 'Axis_03'
+        ),
+        (
+            AxisRef := GVL_Axes.Axes[4],
+            iPersistentDataStorage := GVL.fbPDS,
+            sName := 'Axis_04'
+        ),
+        (
+            AxisRef := GVL_Axes.Axes[5],
+            iPersistentDataStorage := GVL.fbPDS,
+            sName := 'Axis_05'
+        ),
+        (
+            AxisRef := GVL_Axes.Axes[6],
+            iPersistentDataStorage := GVL.fbPDS,
+            sName := 'Axis_06'
+        ),
+        (
+            AxisRef := GVL_Axes.Axes[7],
+            iPersistentDataStorage := GVL.fbPDS,
+            sName := 'Axis_07'
+        ),
+        (
+            AxisRef := GVL_Axes.Axes[8],
+            iPersistentDataStorage := GVL.fbPDS,
+            sName := 'Axis_08'
+        ),
+        (
+            AxisRef := GVL_Axes.Axes[9],
+            iPersistentDataStorage := GVL.fbPDS,
+            sName := 'Axis_09'
+        ),
+        (
+            AxisRef := GVL_Axes.Axes[10],
+            iPersistentDataStorage := GVL.fbPDS,
+            sName := 'Axis_10'
+        ),
+        (
+            AxisRef := GVL_Axes.Axes[11],
+            iPersistentDataStorage := GVL.fbPDS,
+            sName := 'Axis_11'
+        ),
+        (
+            AxisRef := GVL_Axes.Axes[12],
+            iPersistentDataStorage := GVL.fbPDS,
+            sName := 'Axis_12'
+        ),
+        (
+            AxisRef := GVL_Axes.Axes[13],
+            iPersistentDataStorage := GVL.fbPDS,
+            sName := 'Axis_13'
+        ),
+        (
+            AxisRef := GVL_Axes.Axes[14],
+            iPersistentDataStorage := GVL.fbPDS,
+            sName := 'Axis_14'
+        ),
+        (
+            AxisRef := GVL_Axes.Axes[15],
+            iPersistentDataStorage := GVL.fbPDS,
+            sName := 'Axis_15'
+        ),
+        (
+            AxisRef := GVL_Axes.Axes[16],
+            iPersistentDataStorage := GVL.fbPDS,
+            sName := 'Axis_16'
+        ),
+        (
+            AxisRef := GVL_Axes.Axes[17],
+            iPersistentDataStorage := GVL.fbPDS,
+            sName := 'Axis_17'
+        ),
+        (
+            AxisRef := GVL_Axes.Axes[18],
+            iPersistentDataStorage := GVL.fbPDS,
+            sName := 'Axis_18'
+        ),
+        (
+            AxisRef := GVL_Axes.Axes[19],
+            iPersistentDataStorage := GVL.fbPDS,
+            sName := 'Axis_19'
+        ),
+        (
+            AxisRef := GVL_Axes.Axes[20],
+            iPersistentDataStorage := GVL.fbPDS,
+            sName := 'Axis_20'
+        ),
+        (
+            AxisRef := GVL_Axes.Axes[21],
+            iPersistentDataStorage := GVL.fbPDS,
+            sName := 'Axis_21'
+        ),
+        (
+            AxisRef := GVL_Axes.Axes[22],
+            iPersistentDataStorage := GVL.fbPDS,
+            sName := 'Axis_22'
+        ),
+        (
+            AxisRef := GVL_Axes.Axes[23],
+            iPersistentDataStorage := GVL.fbPDS,
+            sName := 'Axis_23'
+        ),
+        (
+            AxisRef := GVL_Axes.Axes[24],
+            iPersistentDataStorage := GVL.fbPDS,
+            sName := 'Axis_24'
+        ),
+        (
+            AxisRef := GVL_Axes.Axes[25],
+            iPersistentDataStorage := GVL.fbPDS,
+            sName := 'Axis_25'
+        ),
+        (
+            AxisRef := GVL_Axes.Axes[26],
+            iPersistentDataStorage := GVL.fbPDS,
+            sName := 'Axis_26'
+        ),
+        (
+            AxisRef := GVL_Axes.Axes[27],
+            iPersistentDataStorage := GVL.fbPDS,
+            sName := 'Axis_27'
+        ),
+        (
+            AxisRef := GVL_Axes.Axes[28],
+            iPersistentDataStorage := GVL.fbPDS,
+            sName := 'Axis_28'
+        ),
+        (
+            AxisRef := GVL_Axes.Axes[29],
+            iPersistentDataStorage := GVL.fbPDS,
+            sName := 'Axis_29'
+        ),
+        (
+            AxisRef := GVL_Axes.Axes[30],
+            iPersistentDataStorage := GVL.fbPDS,
+            sName := 'Axis_30'
+        ),
+        (
+            AxisRef := GVL_Axes.Axes[31],
+            iPersistentDataStorage := GVL.fbPDS,
+            sName := 'Axis_31'
+        ),
+        (
+            AxisRef := GVL_Axes.Axes[32],
+            iPersistentDataStorage := GVL.fbPDS,
+            sName := 'Axis_32'
+        ),
+        (
+            AxisRef := GVL_Axes.Axes[33],
+            iPersistentDataStorage := GVL.fbPDS,
+            sName := 'Axis_33'
+        ),
+        (
+            AxisRef := GVL_Axes.Axes[34],
+            iPersistentDataStorage := GVL.fbPDS,
+            sName := 'Axis_34'
+        ),
+        (
+            AxisRef := GVL_Axes.Axes[35],
+            iPersistentDataStorage := GVL.fbPDS,
+            sName := 'Axis_35'
+        ),
+        (
+            AxisRef := GVL_Axes.Axes[36],
+            iPersistentDataStorage := GVL.fbPDS,
+            sName := 'Axis_36'
+        ),
+        (
+            AxisRef := GVL_Axes.Axes[37],
+            iPersistentDataStorage := GVL.fbPDS,
+            sName := 'Axis_37'
+        ),
+        (
+            AxisRef := GVL_Axes.Axes[38],
+            iPersistentDataStorage := GVL.fbPDS,
+            sName := 'Axis_38'
+        ),
+        (
+            AxisRef := GVL_Axes.Axes[39],
+            iPersistentDataStorage := GVL.fbPDS,
+            sName := 'Axis_39'
+        ),
+        (
+            AxisRef := GVL_Axes.Axes[40],
+            iPersistentDataStorage := GVL.fbPDS,
+            sName := 'Axis_40'
+        ),
+        (
+            AxisRef := GVL_Axes.Axes[41],
+            iPersistentDataStorage := GVL.fbPDS,
+            sName := 'Axis_41'
+        ),
+        (
+            AxisRef := GVL_Axes.Axes[42],
+            iPersistentDataStorage := GVL.fbPDS,
+            sName := 'Axis_42'
+        ),
+        (
+            AxisRef := GVL_Axes.Axes[43],
+            iPersistentDataStorage := GVL.fbPDS,
+            sName := 'Axis_43'
+        ),
+        (
+            AxisRef := GVL_Axes.Axes[44],
+            iPersistentDataStorage := GVL.fbPDS,
+            sName := 'Axis_44'
+        ),
+        (
+            AxisRef := GVL_Axes.Axes[45],
+            iPersistentDataStorage := GVL.fbPDS,
+            sName := 'Axis_45'
+        ),
+        (
+            AxisRef := GVL_Axes.Axes[46],
+            iPersistentDataStorage := GVL.fbPDS,
+            sName := 'Axis_46'
+        ),
+        (
+            AxisRef := GVL_Axes.Axes[47],
+            iPersistentDataStorage := GVL.fbPDS,
+            sName := 'Axis_47'
+        ),
+        (
+            AxisRef := GVL_Axes.Axes[48],
+            iPersistentDataStorage := GVL.fbPDS,
+            sName := 'Axis_48'
+        ),
+        (
+            AxisRef := GVL_Axes.Axes[49],
+            iPersistentDataStorage := GVL.fbPDS,
+            sName := 'Axis_49'
+        ),
+        (
+            AxisRef := GVL_Axes.Axes[50],
+            iPersistentDataStorage := GVL.fbPDS,
+            sName := 'Axis_50'
+        ),
+        (
+            AxisRef := GVL_Axes.Axes[51],
+            iPersistentDataStorage := GVL.fbPDS,
+            sName := 'Axis_51'
+        ),
+        (
+            AxisRef := GVL_Axes.Axes[52],
+            iPersistentDataStorage := GVL.fbPDS,
+            sName := 'Axis_52'
+        )
     ];
 
-    {attribute 'pytmc' :='
-        pv: @(PREFIX)INCR
-        io: i
+    bFirstScan : BOOL := TRUE;
+
+    {attribute 'pytmc' := '
+		pv: @(PREFIX)INCR
+		io: i
     '}
     stIncr: ST_PytmcTypes;
-    {attribute 'pytmc' :='
-        pv: @(PREFIX)SET
-        io: io
+    {attribute 'pytmc' := '
+		pv: @(PREFIX)SET
+		io: io
     '}
     stSet: ST_PytmcTypes;
 
     timer: TON := (PT := T#2S);
     rand: DRAND;
-    idx: UINT;
     mult: LREAL;
     nI : UINT;
 END_VAR
 VAR PERSISTENT
-    {attribute 'pytmc' :='
-        pv: @(PREFIX)PERS:PASS0
-        io: io
-        autosave_pass0: VAL
+    {attribute 'pytmc' := '
+		pv: @(PREFIX)PERS:PASS0
+		io: io
+		autosave_pass0: VAL
     '}
     afPersistentPass0: ARRAY[1..nInArray] OF LREAL;
-    {attribute 'pytmc' :='
-        pv: @(PREFIX)PERS:PASS1
-        io: io
-        autosave_pass1: VAL
+    {attribute 'pytmc' := '
+		pv: @(PREFIX)PERS:PASS1
+		io: io
+		autosave_pass1: VAL
     '}
     afPersistentPass1: ARRAY[1..nInArray] OF LREAL;
 END_VAR
 ]]></Declaration>
     <Implementation>
-      <ST><![CDATA[
-fbMotion01(stMotionStage:=M1);
-fbMotion02(stMotionStage:=M2);
+      <ST><![CDATA[IF bFirstScan THEN
+    ConfigureStage(
+        fbStage := fbMotorM1
+    );
+    ConfigureStage(
+        fbStage := fbMotorM2
+    );
+    FOR nI := 1 TO nMotAbsAxes DO
+        ConfigureStage(
+            fbStage := afbMotorAbs[nI]
+        );
+    END_FOR
+    bFirstScan := FALSE;
+END_IF
 
-FOR nI := 1 TO nMotAbsAxes BY 1 DO
-    fbMotionArr[nI]();
+GVL.fbPDS();
+fbMotorM1();
+fbMotorM2();
+FOR nI := 1 TO nMotAbsAxes DO
+    afbMotorAbs[nI]();
 END_FOR
 
 timer(
@@ -236,5 +410,27 @@ IF timer.Q THEN
     F_UpdateArray(stIncr := stIncr);
 END_IF]]></ST>
     </Implementation>
+    <Method Name="ConfigureStage" Id="{ccd2a8dd-162a-46f1-837d-d885c8211f9f}">
+      <Declaration><![CDATA[// First-scan setup of one simulated stage. The simulated NC axes have no limit, home or brake
+// I/O, so the limit inputs keep their TRUE default and homing is off. The legacy
+// FB_MotionStageSim enabled its stage unconditionally; this keeps that behaviour.
+METHOD PRIVATE ConfigureStage
+VAR_IN_OUT
+    fbStage : FB_MotionStageNC;
+END_VAR
+]]></Declaration>
+      <Implementation>
+        <ST><![CDATA[fbStage.SetModeEnableLimits(
+    LimBackward := TRUE,
+    LimForward := TRUE,
+    HomeEnable := FALSE,
+    BrakeMode := E_StageBrakeMode.IF_ENABLED,
+    EnableMode := E_StageEnableMode.DURING_MOTION,
+    HomeMode := E_EpicsHomeCmd.NONE,
+    UserEnable := TRUE,
+    HardwareEnable := TRUE
+);]]></ST>
+      </Implementation>
+    </Method>
   </POU>
 </TcPlcObject>
