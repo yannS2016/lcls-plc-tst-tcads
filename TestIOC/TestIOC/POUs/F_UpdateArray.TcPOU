@@ -2,19 +2,19 @@
 <TcPlcObject Version="1.1.0.1" ProductVersion="3.1.4026.12">
   <POU Name="F_UpdateArray" Id="{3ef87d3f-7287-4f09-82d6-2a1343ccd38d}" SpecialFunc="None">
     <Declaration><![CDATA[
-FUNCTION F_UpdateArray 
+FUNCTION F_UpdateArray
 VAR_IN_OUT
-	stIncr : ST_PytmcTypes;
+    stIncr : ST_PytmcTypes;
 END_VAR
 VAR
-	idx : UINT;
+    idx : UINT;
 END_VAR
 ]]></Declaration>
     <Implementation>
       <ST><![CDATA[
 // Array, copy value to next and add one in first slot
 FOR idx := 0 TO GVL.nPytmcTypesArrayLength - 1 DO
-	stIncr.arrBool[GVL.nPytmcTypesArrayLength - idx] := stIncr.arrBool[GVL.nPytmcTypesArrayLength - 1 - idx];
+    stIncr.arrBool[GVL.nPytmcTypesArrayLength - idx] := stIncr.arrBool[GVL.nPytmcTypesArrayLength - 1 - idx];
 END_FOR
 stIncr.arrBool[0] := NOT stIncr.arrBool[0];
 
@@ -43,7 +43,7 @@ stIncr.arrBool[0] := NOT stIncr.arrBool[0];
 // stIncr.arrWord[0] := stIncr.arrWord[0] + 1;
 
 FOR idx := 0 TO GVL.nPytmcTypesArrayLength - 1 DO
-	stIncr.arrInt[GVL.nPytmcTypesArrayLength - idx] := stIncr.arrInt[GVL.nPytmcTypesArrayLength - 1 - idx];
+    stIncr.arrInt[GVL.nPytmcTypesArrayLength - idx] := stIncr.arrInt[GVL.nPytmcTypesArrayLength - 1 - idx];
 END_FOR
 stIncr.arrInt[0] := stIncr.arrInt[0] + 1;
 
@@ -60,7 +60,7 @@ stIncr.arrInt[0] := stIncr.arrInt[0] + 1;
 // stIncr.arrDword[0] := stIncr.arrDword[0] + 1;
 
 FOR idx := 0 TO GVL.nPytmcTypesArrayLength - 1 DO
-	stIncr.arrDint[GVL.nPytmcTypesArrayLength - idx] := stIncr.arrDint[GVL.nPytmcTypesArrayLength - 1 - idx];
+    stIncr.arrDint[GVL.nPytmcTypesArrayLength - idx] := stIncr.arrDint[GVL.nPytmcTypesArrayLength - 1 - idx];
 END_FOR
 stIncr.arrDint[0] := stIncr.arrDint[0] + 1;
 
@@ -71,18 +71,15 @@ stIncr.arrDint[0] := stIncr.arrDint[0] + 1;
 // stIncr.arrUdint[0] := stIncr.arrUdint[0] + 1;
 
 FOR idx := 0 TO GVL.nPytmcTypesArrayLength - 1 DO
-	stIncr.arrReal[GVL.nPytmcTypesArrayLength - idx] := stIncr.arrReal[GVL.nPytmcTypesArrayLength - 1 - idx];
+    stIncr.arrReal[GVL.nPytmcTypesArrayLength - idx] := stIncr.arrReal[GVL.nPytmcTypesArrayLength - 1 - idx];
 END_FOR
 stIncr.arrReal[0] := stIncr.arrReal[0] + 1.0;
 
 FOR idx := 0 TO GVL.nPytmcTypesArrayLength - 1 DO
-	stIncr.arrLreal[GVL.nPytmcTypesArrayLength - idx] := stIncr.arrLreal[GVL.nPytmcTypesArrayLength - 1 - idx];
+    stIncr.arrLreal[GVL.nPytmcTypesArrayLength - idx] := stIncr.arrLreal[GVL.nPytmcTypesArrayLength - 1 - idx];
 END_FOR
 stIncr.arrLreal[0] := stIncr.arrLreal[0] + 1.0;
 ]]></ST>
     </Implementation>
-    <LineIds Name="F_UpdateArray">
-      <LineId Id="1" Count="68" />
-    </LineIds>
   </POU>
 </TcPlcObject>

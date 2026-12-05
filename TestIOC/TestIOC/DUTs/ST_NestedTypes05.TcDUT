@@ -4,7 +4,7 @@
     <Declaration><![CDATA[
 TYPE ST_NestedTypes05 :
 STRUCT
-	stPytmcTypes : ST_PytmcTypes;
+    stPytmcTypes : ST_PytmcTypes;
 END_STRUCT
 END_TYPE
 ]]></Declaration>

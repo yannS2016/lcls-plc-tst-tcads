@@ -1,13 +1,13 @@
-#!c:/Repos/ads-ioc/R1.0.2///bin/windows-x64/adsIoc
+#!C:/Repos/ads-ioc/R2.4.1//bin/rhel7-x86_64/adsIoc
 ################### AUTO-GENERATED DO NOT EDIT ###################
 #
 #         Project: TestIOC.tsproj
 #        PLC name: TestIOC (TestIOC Instance)
-# Generated using: pytmc 2.19.1
+# Generated using: pytmc 2.24.1
 # Project version: unknown
 #    Project hash: unknown
-#     PLC IP/host: 172.21.148.154
-#      PLC Net ID: 172.21.148.154.1.1
+#     PLC IP/host: 192.168.0.9
+#      PLC Net ID: 192.168.0.9.1.1
 # ** DEVELOPMENT MODE IOC **
 # * Using IOC boot directory for autosave.
 # * Archiver settings will not be configured.
@@ -16,13 +16,13 @@
 #
 #   LCLS General: * (SLAC)
 #   LCLS Vacuum: * (SLAC - LCLS)
-#   lcls-twincat-common-components: * (SLAC)
 #   lcls-twincat-math: * (SLAC - LCLS)
 #   lcls-twincat-motion: * (SLAC)
 #   lcls-twincat-optics: * (SLAC)
 #   lcls-twincat-physics: * (SLAC)
-#   LCLS_MotionAbstraction: * (SLAC)
+#   LCLS_Tc_CC: * (SLAC)
 #   LCLS_Tc_DevAbs: * (SLAC - LCLS)
+#   LCLS_Tc_Motion: * (SLAC - LCLS)
 #   PMPS: * (SLAC - LCLS)
 #   Tc2_MC2: * (Beckhoff Automation GmbH)
 #   Tc2_Standard: * (Beckhoff Automation GmbH)
@@ -47,21 +47,28 @@ dbLoadDatabase("$(ADS_IOC_TOP)/dbd/adsIoc.dbd")
 adsIoc_registerRecordDeviceDriver(pdbbase)
 
 epicsEnvSet("ASYN_PORT",        "ASYN_PLC")
-epicsEnvSet("IPADDR",           "172.21.148.154")
-epicsEnvSet("AMSID",            "172.21.148.154.1.1")
+epicsEnvSet("IPADDR",           "192.168.0.9")
+epicsEnvSet("AMSID",            "192.168.0.9.1.1")
 epicsEnvSet("AMS_PORT",         "851")
-epicsEnvSet("ADS_MAX_PARAMS",   "27755")
+epicsEnvSet("ECAT_STATE_SCAN_SECONDS", "2")
+epicsEnvSet("ADS_MAX_PARAMS",   "36105")
 epicsEnvSet("ADS_SAMPLE_MS",    "50")
 epicsEnvSet("ADS_MAX_DELAY_MS", "100")
 epicsEnvSet("ADS_TIMEOUT_MS",   "1000")
 epicsEnvSet("ADS_TIME_SOURCE",  "0")
 
+# Base StreamDevice protocol search path. A child IOC's own iocsh file
+# (see ADDITIONAL_IOCSH_FILES) can append its own directory, e.g.:
+#   epicsEnvSet("STREAM_PROTOCOL_PATH", "$(STREAM_PROTOCOL_PATH):/path/to/db")
+epicsEnvSet("STREAM_PROTOCOL_PATH", "$(ADS_IOC_TOP)/db")
+
 # Add a route to the PLC automatically:
-system("${ADS_IOC_TOP}/scripts/add_route.sh 172.21.148.154 ^172.*$")
+system("${ADS_IOC_TOP}/scripts/add_route.sh 192.168.0.9 ^172.*$")
 
 # adsAsynPortDriverConfigure(portName, ipaddr, amsaddr, amsport,
 #    asynParamTableSize, priority, noAutoConnect, defaultSampleTimeMS,
-#    maxDelayTimeMS, adsTimeoutMS, defaultTimeSource)
+#    maxDelayTimeMS, adsTimeoutMS, defaultTimeSource,
+#    ethercatMasterAmsNetIdOverride)
 # portName            Asyn port name
 # ipAddr              IP address of PLC
 # amsaddr             AMS Address of PLC
@@ -82,7 +89,10 @@ system("${ADS_IOC_TOP}/scripts/add_route.sh 172.21.148.154 ^172.*$")
 #                         This is the preferred setting.
 #                     EPICS=1: The time stamp will be made when the updated data
 #                         arrives in the EPICS client.
-adsAsynPortDriverConfigure("$(ASYN_PORT)", "$(IPADDR)", "$(AMSID)", "$(AMS_PORT)", "$(ADS_MAX_PARAMS)", 0, 0, "$(ADS_SAMPLE_MS)", "$(ADS_MAX_DELAY_MS)", "$(ADS_TIMEOUT_MS)", "$(ADS_TIME_SOURCE)")
+# ethercatMasterAmsNetIdOverride Optional explicit EtherCAT master AMS Net ID.
+#                     When provided, it overrides automatic discovery; leave
+#                     empty to use the driver's normal discovery behavior.
+adsAsynPortDriverConfigure("$(ASYN_PORT)", "$(IPADDR)", "$(AMSID)", "$(AMS_PORT)", "$(ADS_MAX_PARAMS)", 0, 0, "$(ADS_SAMPLE_MS)", "$(ADS_MAX_DELAY_MS)", "$(ADS_TIMEOUT_MS)", "$(ADS_TIME_SOURCE)", "")
 
 ## Asyn/ADS diagnostics configuration (always loaded)
 #define ASYN_TRACE_ERROR     0x0001
@@ -118,7 +128,6 @@ epicsEnvSet("PREFIX",         "PLC:TestIOC:")
 epicsEnvSet("NUMAXES",        "52")
 epicsEnvSet("MOVE_POLL_RATE", "200")
 epicsEnvSet("IDLE_POLL_RATE", "1000")
-
 
 # Create the EthercatMC controller for the legacy (ST_MotionStage) motors.
 EthercatMCCreateController("$(MOTOR_PORT)", "$(ASYN_PORT)", "$(NUMAXES)", "$(MOVE_POLL_RATE)", "$(IDLE_POLL_RATE)")
@@ -166,14 +175,12 @@ dbLoadRecords("caPutLog.db", "IOC=$(IOC)")
 dbLoadRecords("TwinCAT_TaskInfo.db", "PORT=$(ASYN_PORT),PREFIX=PLC:TestIOC,IDX=1,TASK_PORT=350")
 dbLoadRecords("TwinCAT_AppInfo.db", "PORT=$(ASYN_PORT), PREFIX=PLC:TestIOC")
 
-dbLoadRecords("TwinCAT_Project.db", "PREFIX=PLC:TestIOC,PROJECT=TestIOC.tsproj,HASH=unknown,VERSION=unknown,PYTMC=2.19.1,PLC_HOST=172.21.148.154")
+dbLoadRecords("TwinCAT_Project.db", "PREFIX=PLC:TestIOC,PROJECT=TestIOC.tsproj,HASH=unknown,VERSION=unknown,PYTMC=2.24.1,PLC_HOST=192.168.0.9")
 
 #   LCLS General: * (SLAC)
 dbLoadRecords("TwinCAT_Dependency.db", "PREFIX=PLC:TestIOC,DEPENDENCY=LCLS_General,VERSION=*,VENDOR=SLAC")
 #   LCLS Vacuum: * (SLAC - LCLS)
 dbLoadRecords("TwinCAT_Dependency.db", "PREFIX=PLC:TestIOC,DEPENDENCY=LCLS_Vacuum,VERSION=*,VENDOR=SLAC - LCLS")
-#   lcls-twincat-common-components: * (SLAC)
-dbLoadRecords("TwinCAT_Dependency.db", "PREFIX=PLC:TestIOC,DEPENDENCY=lcls-twincat-common-components,VERSION=*,VENDOR=SLAC")
 #   lcls-twincat-math: * (SLAC - LCLS)
 dbLoadRecords("TwinCAT_Dependency.db", "PREFIX=PLC:TestIOC,DEPENDENCY=lcls-twincat-math,VERSION=*,VENDOR=SLAC - LCLS")
 #   lcls-twincat-motion: * (SLAC)
@@ -182,10 +189,12 @@ dbLoadRecords("TwinCAT_Dependency.db", "PREFIX=PLC:TestIOC,DEPENDENCY=lcls-twinc
 dbLoadRecords("TwinCAT_Dependency.db", "PREFIX=PLC:TestIOC,DEPENDENCY=lcls-twincat-optics,VERSION=*,VENDOR=SLAC")
 #   lcls-twincat-physics: * (SLAC)
 dbLoadRecords("TwinCAT_Dependency.db", "PREFIX=PLC:TestIOC,DEPENDENCY=lcls-twincat-physics,VERSION=*,VENDOR=SLAC")
-#   LCLS_MotionAbstraction: * (SLAC)
-dbLoadRecords("TwinCAT_Dependency.db", "PREFIX=PLC:TestIOC,DEPENDENCY=LCLS_MotionAbstraction,VERSION=*,VENDOR=SLAC")
+#   LCLS_Tc_CC: * (SLAC)
+dbLoadRecords("TwinCAT_Dependency.db", "PREFIX=PLC:TestIOC,DEPENDENCY=LCLS_Tc_CC,VERSION=*,VENDOR=SLAC")
 #   LCLS_Tc_DevAbs: * (SLAC - LCLS)
 dbLoadRecords("TwinCAT_Dependency.db", "PREFIX=PLC:TestIOC,DEPENDENCY=LCLS_Tc_DevAbs,VERSION=*,VENDOR=SLAC - LCLS")
+#   LCLS_Tc_Motion: * (SLAC - LCLS)
+dbLoadRecords("TwinCAT_Dependency.db", "PREFIX=PLC:TestIOC,DEPENDENCY=LCLS_Tc_Motion,VERSION=*,VENDOR=SLAC - LCLS")
 #   PMPS: * (SLAC - LCLS)
 dbLoadRecords("TwinCAT_Dependency.db", "PREFIX=PLC:TestIOC,DEPENDENCY=PMPS,VERSION=*,VENDOR=SLAC - LCLS")
 #   Tc2_MC2: * (Beckhoff Automation GmbH)
@@ -202,10 +211,11 @@ dbLoadRecords("TwinCAT_Dependency.db", "PREFIX=PLC:TestIOC,DEPENDENCY=TcUnit,VER
 cd "$(IOC_TOP)"
 
 ## PLC Project Database files ##
+
 dbLoadRecords("TestIOC.db", "PORT=$(ASYN_PORT),PREFIX=PLC:TestIOC:,IOCNAME=$(IOC),IOC=$(IOC)")
 
-# Total records: 26755
-callbackSetQueueSize(55510)
+# Total records: 35105
+callbackSetQueueSize(72210)
 
 # Autosave and archive settings:
 save_restoreSet_status_prefix("PLC:TestIOC:")
