@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<TcPlcObject Version="1.1.0.1" ProductVersion="3.1.4024.12">
+<TcPlcObject Version="1.1.0.1" ProductVersion="3.1.4026.12">
   <Task Name="PlcTask" Id="{29b160b4-1912-46f6-bc5b-2c131e69995a}">
     <!--CycleTime in micro seconds.-->
     <CycleTime>10000</CycleTime>

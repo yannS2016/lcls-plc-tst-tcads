@@ -15,10 +15,6 @@
 # Libraries:
 #
 #   LCLS General: * (SLAC)
-#   LCLS Vacuum: * (SLAC - LCLS)
-#   lcls-twincat-math: * (SLAC - LCLS)
-#   lcls-twincat-motion: * (SLAC)
-#   lcls-twincat-optics: * (SLAC)
 #   lcls-twincat-physics: * (SLAC)
 #   LCLS_Tc_CC: * (SLAC)
 #   LCLS_Tc_DevAbs: * (SLAC - LCLS)
@@ -51,7 +47,7 @@ epicsEnvSet("IPADDR",           "192.168.0.9")
 epicsEnvSet("AMSID",            "192.168.0.9.1.1")
 epicsEnvSet("AMS_PORT",         "851")
 epicsEnvSet("ECAT_STATE_SCAN_SECONDS", "2")
-epicsEnvSet("ADS_MAX_PARAMS",   "36105")
+epicsEnvSet("ADS_MAX_PARAMS",   "37396")
 epicsEnvSet("ADS_SAMPLE_MS",    "50")
 epicsEnvSet("ADS_MAX_DELAY_MS", "100")
 epicsEnvSet("ADS_TIMEOUT_MS",   "1000")
@@ -129,42 +125,32 @@ epicsEnvSet("NUMAXES",        "52")
 epicsEnvSet("MOVE_POLL_RATE", "200")
 epicsEnvSet("IDLE_POLL_RATE", "1000")
 
-# Create the EthercatMC controller for the legacy (ST_MotionStage) motors.
-EthercatMCCreateController("$(MOTOR_PORT)", "$(ASYN_PORT)", "$(NUMAXES)", "$(MOVE_POLL_RATE)", "$(IDLE_POLL_RATE)")
 
 epicsEnvSet("AXIS_NO",         "1")
 epicsEnvSet("MOTOR_PREFIX",    "")
 epicsEnvSet("MOTOR_NAME",      "$(PREFIX)M1")
-epicsEnvSet("MOTOR_ADS_PATH",  "Main.M1")
-epicsEnvSet("DESC",            "Main.M1 / Axis 1")
+epicsEnvSet("MOTOR_ADS_PATH",  "Main.fbMotorM1")
+epicsEnvSet("DESC",            "Main.fbMotorM1 / Axis 1")
 epicsEnvSet("EGU",             "mm")
 epicsEnvSet("PREC",            "3")
 epicsEnvSet("AXISCONFIG",      "")
 epicsEnvSet("ECAXISFIELDINIT", "")
 epicsEnvSet("AMPLIFIER_FLAGS", "")
-
-# Create an EthercatMC axis instance for each legacy (ST_MotionStage) motor.
-EthercatMCCreateAxis("$(MOTOR_PORT)", "$(AXIS_NO)", "$(AMPLIFIER_FLAGS)", "$(AXISCONFIG)")
-dbLoadRecords("EthercatMC.template", "PREFIX=$(MOTOR_PREFIX), MOTOR_NAME=$(MOTOR_NAME), R=$(MOTOR_NAME)-, MOTOR_PORT=$(MOTOR_PORT), ASYN_PORT=$(ASYN_PORT), AXIS_NO=$(AXIS_NO), DESC=$(DESC), PREC=$(PREC), EGU=$(EGU) $(ECAXISFIELDINIT)")
-dbLoadRecords("EthercatMCreadback.template", "PREFIX=$(MOTOR_PREFIX), MOTOR_NAME=$(MOTOR_NAME), R=$(MOTOR_NAME)-, MOTOR_PORT=$(MOTOR_PORT), ASYN_PORT=$(ASYN_PORT), AXIS_NO=$(AXIS_NO), DESC=$(DESC), PREC=$(PREC) ")
-dbLoadRecords("EthercatMCdebug.template", "PREFIX=$(MOTOR_PREFIX), MOTOR_NAME=$(MOTOR_NAME), MOTOR_PORT=$(MOTOR_PORT), AXIS_NO=$(AXIS_NO), PREC=3")
+# (FB_MotionStageNC: stream bulk and MR uniformity orchestration)
+dbLoadRecords("tcmotor.template", "PORT=$(ASYN_PORT), ADSPORT=$(AMS_PORT), ADSPATH=$(MOTOR_ADS_PATH), PREFIX=$(MOTOR_PREFIX), M=$(MOTOR_NAME), EGU=$(EGU), PREC=$(PREC)")
 
 epicsEnvSet("AXIS_NO",         "2")
 epicsEnvSet("MOTOR_PREFIX",    "")
 epicsEnvSet("MOTOR_NAME",      "$(PREFIX)M2")
-epicsEnvSet("MOTOR_ADS_PATH",  "Main.M2")
-epicsEnvSet("DESC",            "Main.M2 / Axis 2")
+epicsEnvSet("MOTOR_ADS_PATH",  "Main.fbMotorM2")
+epicsEnvSet("DESC",            "Main.fbMotorM2 / Axis 2")
 epicsEnvSet("EGU",             "mm")
 epicsEnvSet("PREC",            "3")
 epicsEnvSet("AXISCONFIG",      "")
 epicsEnvSet("ECAXISFIELDINIT", "")
 epicsEnvSet("AMPLIFIER_FLAGS", "")
-
-# Create an EthercatMC axis instance for each legacy (ST_MotionStage) motor.
-EthercatMCCreateAxis("$(MOTOR_PORT)", "$(AXIS_NO)", "$(AMPLIFIER_FLAGS)", "$(AXISCONFIG)")
-dbLoadRecords("EthercatMC.template", "PREFIX=$(MOTOR_PREFIX), MOTOR_NAME=$(MOTOR_NAME), R=$(MOTOR_NAME)-, MOTOR_PORT=$(MOTOR_PORT), ASYN_PORT=$(ASYN_PORT), AXIS_NO=$(AXIS_NO), DESC=$(DESC), PREC=$(PREC), EGU=$(EGU) $(ECAXISFIELDINIT)")
-dbLoadRecords("EthercatMCreadback.template", "PREFIX=$(MOTOR_PREFIX), MOTOR_NAME=$(MOTOR_NAME), R=$(MOTOR_NAME)-, MOTOR_PORT=$(MOTOR_PORT), ASYN_PORT=$(ASYN_PORT), AXIS_NO=$(AXIS_NO), DESC=$(DESC), PREC=$(PREC) ")
-dbLoadRecords("EthercatMCdebug.template", "PREFIX=$(MOTOR_PREFIX), MOTOR_NAME=$(MOTOR_NAME), MOTOR_PORT=$(MOTOR_PORT), AXIS_NO=$(AXIS_NO), PREC=3")
+# (FB_MotionStageNC: stream bulk and MR uniformity orchestration)
+dbLoadRecords("tcmotor.template", "PORT=$(ASYN_PORT), ADSPORT=$(AMS_PORT), ADSPATH=$(MOTOR_ADS_PATH), PREFIX=$(MOTOR_PREFIX), M=$(MOTOR_NAME), EGU=$(EGU), PREC=$(PREC)")
 
 
 dbLoadRecords("iocSoft.db", "IOC=PLC:TestIOC")
@@ -179,14 +165,6 @@ dbLoadRecords("TwinCAT_Project.db", "PREFIX=PLC:TestIOC,PROJECT=TestIOC.tsproj,H
 
 #   LCLS General: * (SLAC)
 dbLoadRecords("TwinCAT_Dependency.db", "PREFIX=PLC:TestIOC,DEPENDENCY=LCLS_General,VERSION=*,VENDOR=SLAC")
-#   LCLS Vacuum: * (SLAC - LCLS)
-dbLoadRecords("TwinCAT_Dependency.db", "PREFIX=PLC:TestIOC,DEPENDENCY=LCLS_Vacuum,VERSION=*,VENDOR=SLAC - LCLS")
-#   lcls-twincat-math: * (SLAC - LCLS)
-dbLoadRecords("TwinCAT_Dependency.db", "PREFIX=PLC:TestIOC,DEPENDENCY=lcls-twincat-math,VERSION=*,VENDOR=SLAC - LCLS")
-#   lcls-twincat-motion: * (SLAC)
-dbLoadRecords("TwinCAT_Dependency.db", "PREFIX=PLC:TestIOC,DEPENDENCY=lcls-twincat-motion,VERSION=*,VENDOR=SLAC")
-#   lcls-twincat-optics: * (SLAC)
-dbLoadRecords("TwinCAT_Dependency.db", "PREFIX=PLC:TestIOC,DEPENDENCY=lcls-twincat-optics,VERSION=*,VENDOR=SLAC")
 #   lcls-twincat-physics: * (SLAC)
 dbLoadRecords("TwinCAT_Dependency.db", "PREFIX=PLC:TestIOC,DEPENDENCY=lcls-twincat-physics,VERSION=*,VENDOR=SLAC")
 #   LCLS_Tc_CC: * (SLAC)
@@ -214,8 +192,8 @@ cd "$(IOC_TOP)"
 
 dbLoadRecords("TestIOC.db", "PORT=$(ASYN_PORT),PREFIX=PLC:TestIOC:,IOCNAME=$(IOC),IOC=$(IOC)")
 
-# Total records: 35105
-callbackSetQueueSize(72210)
+# Total records: 36396
+callbackSetQueueSize(74792)
 
 # Autosave and archive settings:
 save_restoreSet_status_prefix("PLC:TestIOC:")
