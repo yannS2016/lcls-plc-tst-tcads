@@ -982,7 +982,7 @@ External Setpoint Generation:
 			</Relations>
 		</DataType>
 	</DataTypes>
-	<Instance TmcHash="{377A2CAC-8AE7-50DD-959E-B509F7EC6024}">
+	<Instance TmcHash="{538E51B8-2000-A159-8209-2B383BB5CC60}">
 		<Vars VarGrpType="1">
 			<Name>PlcTask Inputs</Name>
 			<Var>
